@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="https://www.animesenseijp.com/favicon.ico" sizes="32x32">
+<link rel="icon" href="https://www.animesenseijp.com/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://www.animesenseijp.com/assets/apple-touch-icon.png">
+<title>下書き：カスタム</title><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="description" content="Private Akihabara anime tour in English: ¥18,000 per person for 1–2 guests, ¥45,000 per group of 3–4, ¥54,000 per group of 5–6. Custom Tokyo days and multi-day plans too.">
+
+
+
+
+
+
+
+<meta name="theme-color" content="#E0342A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://www.animesenseijp.com/assets/css/tours.css">
+<style>
+/* 2026-12-15 玉44（ユウキ決定）: スマホ〜767px=案1「全面写真ヒーロー」／PC 768px〜=案4「写真帯＋切り替えカード」。
+   見本は booking-trends-board/custom-tours-shutto-5/p1・p4。正本はこのファイル（sync_to_www.py が site/public へ流す）。
+   黒い太枠・ベタ影はやめ、細線＋角丸。文章・値段・予約カレンダー・フォーム・FAQの中身は変えていない。 */
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip}
+.site-head{border-bottom:1px solid var(--line)}
+.site-head .wrap,.site-foot .wrap{max-width:1180px}
+@media(min-width:768px){.site-head .wrap,.site-foot .wrap{padding:0 40px}}
+@media(max-width:767px){.pc{display:none!important}}
+@media(min-width:768px){.m{display:none!important}}
+.cx{font-size:15.5px;line-height:1.65}
+.cx p{margin:0}
+.cx img{display:block;max-width:100%;object-fit:cover}
+.cx h1,.cx h2,.cx h3{margin:0;text-transform:uppercase;line-height:1.04}
+.cx h2,.cx .sec h2{font-size:clamp(28px,4.4vw,44px)}
+.cx h3{font-size:20px}
+.cx .w{max-width:1180px;margin:0 auto;padding:0 20px}
+.cx .sec{padding:44px 0}
+.cx .sec.t{background:var(--bg-2)}
+.cx .ey{display:flex;align-items:center;gap:8px;font:800 12px/1 var(--maru);letter-spacing:.16em;color:var(--ac-deep);text-transform:uppercase;margin:0 0 10px;background:none;padding:0}
+.cx .ey:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ac)}
+.cx .sh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.cx .sh>p{color:var(--sub);max-width:520px;font-size:14.5px}
+.cx .sh a{color:var(--ac-deep)}
+.cx .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--ink);color:#fff;font-weight:800;font-size:15px;text-decoration:none;border:0;box-shadow:none;white-space:nowrap;transform:none}
+.cx .btn:hover{transform:none;box-shadow:none;opacity:.9}
+.cx .btn.red{background:var(--ac)}
+.cx .btn.o{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.cx .btn.wide{width:100%}
+.cx .small{font-size:13px;color:var(--sub)}
+.cx .note{font-size:13px;color:var(--sub);margin-top:12px}
+.cx .crumbs{font-size:13px;font-weight:400;color:var(--sub);margin:0}
+.cx .crumbs a{color:var(--ac-deep)}
+.cx .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.cx .rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;scrollbar-width:none;margin:0 -20px;padding:0 20px 4px}
+.cx .rail::-webkit-scrollbar{display:none}
+.cx .rail>*{scroll-snap-align:start}
+@media(min-width:768px){.cx .w{padding:0 40px}.cx .sec{padding:64px 0}}
+
+/* ── 一画面目 ── */
+.cx .page-head{background:#fff;border:0;padding:0}
+.cx-rate{font-weight:800;font-size:13px;padding:7px 12px;border-radius:999px;white-space:nowrap;color:var(--ink)}
+.cx-rate b{color:var(--ac)}
+@media(max-width:767px){
+  .cx-hero{position:relative;color:#fff;min-height:min(78svh,640px);display:flex;align-items:flex-end;overflow:hidden}
+  .cx-hero>img{position:absolute;inset:0;width:100%;height:100%;object-position:50% 22%}
+  .cx-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.78))}
+  .cx-hero .w{position:relative;z-index:1;width:100%;padding-top:24px;padding-bottom:26px}
+  .cx .cx-hero .crumbs{color:#fff;margin-bottom:10px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+  .cx .cx-hero .crumbs a{color:#fff}
+  .cx .cx-hero h1{font-size:clamp(44px,8vw,92px);color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+  .cx-hero .cx-pr{margin-top:10px;font-size:16px;max-width:560px}
+  .cx-hero .cx-pr b{color:#fff;background:var(--ac);padding:1px 6px;border-radius:6px}
+  .cx-hero .ctas{margin-top:16px}
+  .cx .cx-hero .btn.o{background:rgba(255,255,255,.95);box-shadow:none}
+  .cx-rate.m{position:absolute;top:16px;right:16px;z-index:2;background:#fff}
+}
+@media(min-width:768px){
+  .cx-hero{padding:16px 0 0}
+  .cx-hero>img{display:none}
+  .cx-hero .rt{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+  .cx .cx-hero h1{font-size:clamp(38px,7vw,84px);margin-top:6px}
+  .cx-rate.pc{border:1.5px solid var(--line);padding:6px 12px}
+  .cx-strip{display:grid;grid-template-columns:1.6fr repeat(5,1fr) 1.6fr;gap:8px;padding:18px 40px 0}
+  .cx-strip img{height:270px;width:100%;border-radius:16px}
+}
+.cx-intro{padding:22px 0 8px}
+.cx-intro .w{display:grid;gap:16px}
+.cx-intro .lead{font-size:15px;line-height:1.65;color:var(--sub);max-width:760px;margin:0}
+.cx-facts{display:grid;grid-template-columns:1fr 1fr;margin:0}
+.cx-facts dt{font-weight:800;font-size:11px;letter-spacing:.12em;color:var(--ac-deep);text-transform:uppercase}
+.cx-facts dd{margin:2px 0 0}
+@media(max-width:767px){
+  .cx-facts{border-top:1.5px solid var(--line);border-bottom:1.5px solid var(--line)}
+  .cx-facts div{padding:10px 0;font-size:13.5px;line-height:1.45}
+  .cx-facts div:nth-child(odd){padding-right:12px}
+}
+@media(min-width:768px){
+  .cx-intro{padding:18px 0 8px}
+  .cx-intro .w{grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
+  .cx-intro .lead{font-size:14.5px}
+  .cx-intro .cx-pr{font-size:15.5px;margin-top:10px}
+  .cx-intro .cx-pr b{color:var(--ac-deep)}
+  .cx-intro .ctas{margin-top:12px}
+  .cx-facts{gap:6px}
+  .cx-facts div{background:var(--bg-2);border-radius:12px;padding:9px 12px;font-size:12.5px;line-height:1.4}
+  .cx-facts dt{font-size:10.5px}
+}
+
+/* ── 3つのツアー（スマホ=横スワイプ／PC=切り替えカード） ── */
+.cx-sw{display:none}
+.cx-card{border:1.5px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.cx-card .ph{position:relative;overflow:hidden;aspect-ratio:4/3}
+.cx-card .ph img{position:absolute;inset:0;width:100%;height:100%}
+.cx-card .flag{position:absolute;top:10px;left:10px;z-index:1;background:var(--ac);color:#fff;font-weight:800;font-size:12px;padding:4px 10px;border-radius:999px}
+.cx-card .bd{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cx-card .meta{font-size:12.5px;font-weight:800;color:var(--sub)}
+.cx-card .sell{font-size:14px;color:var(--sub)}
+.cx-card ul{margin:0;padding-left:18px;font-size:13.5px;flex:1}
+.cx-card .small{margin-top:2px}
+@media(max-width:767px){.cx-card{flex:0 0 84%}}
+@media(min-width:768px){
+  .cx-sw{display:flex;gap:6px;background:var(--bg-2);padding:5px;border-radius:999px;margin-bottom:14px;overflow-x:auto;scrollbar-width:none}
+  .cx-sw button{flex:1 0 auto;border:0;background:transparent;font:800 13.5px var(--maru);padding:10px 14px;border-radius:999px;cursor:pointer;color:var(--sub);white-space:nowrap}
+  .cx-sw button[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+  .cx .cx-shapes{display:block;overflow:visible;margin:0;padding:0}
+  .cx-card{display:none;border-radius:20px}
+  .cx-card.on{display:grid;grid-template-columns:1.15fr 1fr;min-height:420px}
+  .cx-card .ph{aspect-ratio:auto}
+  .cx-card .bd{padding:30px;justify-content:center;gap:10px}
+  .cx .cx-card h3{font-size:clamp(24px,3vw,34px)}
+  .cx-card .sell{font-size:14.5px}
+  .cx-card ul{font-size:14px;flex:none}
+}
+
+/* ── 予約カード（中身・JSは従来のまま。見た目だけ細線へ） ── */
+.cx .booker{max-width:none;width:auto;margin:0;padding:0;border:1.5px solid var(--line);border-radius:18px;box-shadow:none;overflow:hidden;background:#fff;display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.cx .booker>.bk-l{grid-column:1;padding:20px;border-bottom:1.5px solid var(--line)}
+.cx .booker>.bk-mount{grid-column:1;grid-row:auto;margin:0;padding:12px;min-height:520px;border:0;box-shadow:none}
+@media(min-width:768px){
+  .cx .booker{grid-template-columns:330px minmax(0,1fr)}
+  .cx .booker>.bk-l{border-bottom:0;border-right:1.5px solid var(--line)}
+  .cx .booker>.bk-mount{grid-column:2;grid-row:1}
+}
+.cx .booker .bk-t{font:800 13px var(--maru);color:var(--sub);margin:0 0 8px;letter-spacing:0;text-transform:none}
+.cx .pv-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.cx .pv-tabs button{flex:0 0 auto;padding:8px 12px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--txt);font:800 13px var(--maru);cursor:pointer;box-shadow:none}
+.cx .pv-tabs button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:none}
+.cx .bk-guests{display:block;margin:0 0 14px}
+.cx .bk-guests[hidden]{display:none}
+.cx .bk-guests .lbl{display:block;font-weight:800;font-size:13px;color:var(--sub);margin:0 0 8px}
+.cx .bk-guests .chips{display:flex;gap:6px;flex-wrap:wrap;margin:0}
+.cx .bk-guests .chips button{width:36px;height:36px;padding:0;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--txt);font:800 14px var(--maru);cursor:pointer;box-shadow:none}
+.cx .bk-guests .chips button[aria-pressed="true"]{background:var(--ac);border-color:var(--ac);color:#fff;box-shadow:none}
+.cx .bk-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin:0;padding:0;border:0}
+.cx .bk-price b{font:400 30px var(--disp);color:var(--ac-deep);line-height:1.1}
+.cx .bk-price span{font:800 13px var(--maru);color:var(--sub)}
+.cx .booker .bk-note{font-size:12.5px;font-weight:400;color:var(--sub);margin:10px 0 0;line-height:1.55}
+.cx .pv-ask{display:block;margin:6px 0 0;font-weight:800;font-size:12.5px;color:var(--ac-deep)}
+
+/* ── 含まれる／含まれない ── */
+.cx-io{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media(min-width:768px){.cx-io{grid-template-columns:1.6fr 1fr}}
+.cx-io>div{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:16px 18px}
+.cx .cx-io h3{font-size:18px;margin-bottom:6px}
+.cx .cx-io .no h3{color:var(--ac-deep)}
+.cx-io ul{margin:0;padding-left:18px;font-size:14px}
+.cx-io li{margin:2px 0}
+
+/* ── 3ステップ（スマホ=写真小＋文／PC=写真いっぱいに白文字） ── */
+.cx-steps{display:grid;gap:12px}
+.cx-step .k{font:400 13px var(--disp);color:var(--ac);letter-spacing:.06em}
+@media(max-width:767px){
+  .cx-step{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:12px}
+  .cx-step img{width:96px;height:96px;border-radius:12px}
+  .cx .cx-step h3{font-size:17px;margin:2px 0 4px}
+  .cx-step .d{font-size:13.5px;color:var(--sub)}
+}
+@media(min-width:768px){
+  .cx-steps{grid-template-columns:repeat(3,1fr);gap:10px}
+  .cx-step{position:relative;border-radius:16px;overflow:hidden;min-height:200px;color:#fff;display:flex;align-items:flex-end}
+  .cx-step img{position:absolute;inset:0;width:100%;height:100%}
+  .cx-step:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.82) 70%)}
+  .cx-step .bd{position:relative;z-index:1;padding:14px}
+  .cx-step .k{color:#ffb3ad}
+  .cx .cx-step h3{font-size:18px;margin:2px 0 4px}
+  .cx-step .d{font-size:13px;opacity:.92}
+}
+.cx-sample{display:grid;gap:16px;margin-top:16px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:14px}
+.cx-sample a.im{display:block}
+.cx-sample img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.cx-sample .cap{margin-top:6px}
+.cx-sample ul{margin:8px 0 0;padding-left:18px;font-size:14px}
+@media(min-width:768px){
+  .cx-sample{display:flex;gap:14px;align-items:center;margin-top:12px;background:none;border:0;border-radius:0;padding:0}
+  .cx-sample a.im{flex:none;width:200px}
+  .cx-sample img{border-radius:10px}
+  .cx-sample .ey,.cx-sample ul{display:none}
+  .cx .cx-sample h3{display:inline;font:800 13px var(--maru);text-transform:none;color:var(--txt)}
+  .cx-sample .cap{display:inline;margin:0}
+}
+
+/* ── 実例4つ（スマホ=横スワイプ／PC=列） ── */
+.cx-ex{flex:0 0 86%;background:#fff;border:1.5px solid var(--line);border-radius:18px;overflow:hidden}
+.cx-ex img{width:100%;aspect-ratio:16/10}
+.cx-ex .bd{padding:14px}
+.cx-ex .tg{font-size:11.5px;font-weight:800;letter-spacing:.08em;color:var(--ac-deep);text-transform:uppercase}
+.cx-ex .xn{display:inline-block;margin:6px 0 0;background:var(--ink);color:#fff;border-radius:999px;font-weight:800;font-size:11px;letter-spacing:.06em;padding:2px 10px}
+.cx .cx-ex h3{font-size:18px;margin:4px 0 6px}
+.cx-ex .sell{font-size:13px;color:var(--sub)}
+.cx-ex details{border-top:1px solid var(--line);margin-top:8px}
+.cx-ex summary{cursor:pointer;list-style:none;font-weight:800;font-size:13px;padding:9px 0;display:flex;justify-content:space-between;gap:10px}
+.cx-ex summary::-webkit-details-marker{display:none}
+.cx-ex summary:after{content:"+";color:var(--ac);font-size:20px;line-height:1}
+.cx-ex details[open] summary:after{content:"–"}
+.cx-ex ol{margin:0;padding:0;list-style:none;font-size:13px}
+.cx-ex ol li{padding:2px 0}
+.cx-ex .kv p{font-size:12.5px;color:var(--sub);margin-top:6px}
+@media(min-width:768px){
+  .cx .cx-exr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;margin:0;padding:0}
+  .cx-ex{flex:none}
+  .cx-ex img{aspect-ratio:3/2}
+}
+@media(min-width:1024px){.cx .cx-exr{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* ── Good to know ── */
+.cx-gtk{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:768px){.cx-gtk{grid-template-columns:1.4fr 1fr;align-items:start}}
+.cx-gtk table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;font-size:14px;margin:0}
+.cx-gtk caption{text-align:left;font-weight:800;margin-bottom:6px}
+.cx-gtk th,.cx-gtk td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.cx-gtk tr:last-child th,.cx-gtk tr:last-child td{border-bottom:0}
+.cx-gtk th{color:var(--sub);font-weight:400;width:52%;white-space:normal}
+.cx-gtk td{font-weight:800;color:var(--txt)}
+.cx-gtk ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:14px}
+.cx-gtk li{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:11px 14px}
+
+/* ── Instagram ── */
+.cx-ig{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:4px -20px 0;padding:0 20px}
+.cx-ig::-webkit-scrollbar{display:none}
+.cx-ig a{flex:0 0 auto;width:132px;display:block}
+.cx-ig img{width:100%;aspect-ratio:3/4;border-radius:12px}
+@media(min-width:768px){.cx-ig{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:4px 0 0;padding:0;overflow:visible}.cx-ig a{width:auto}}
+
+/* ── フォーム ── */
+.cx-fm{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+@media(min-width:768px){.cx-fm{grid-template-columns:minmax(220px,330px) minmax(0,1fr);align-items:start}}
+.cx-side img{width:100%;aspect-ratio:1;border-radius:16px;object-position:50% 20%}
+.cx-side .rv{display:grid;gap:6px;margin-top:12px}
+.cx-side .rv a{display:block;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;font-size:13.5px;font-weight:800;text-decoration:none;color:var(--txt)}
+.cx-side .rv a:hover{color:var(--ac-deep)}
+@media(max-width:767px){.cx-side img{max-height:320px}}
+.cx [hidden]{display:none!important}
+.cx .form fieldset{border:0;margin:0;padding:0;min-width:0;display:grid;gap:8px}
+.cx .form legend{padding:0;margin-bottom:8px}
+.cx .form .row2{display:grid;grid-template-columns:minmax(0,1fr) 8rem;gap:8px}
+.cx .form{grid-template-columns:minmax(0,1fr);gap:12px;background:#fff;border:1.5px solid var(--line);border-radius:18px;box-shadow:none;padding:18px}
+.cx .form label,.cx .form legend{font-weight:800;font-size:13px}
+.cx .form input,.cx .form select,.cx .form textarea{border-width:1.5px;padding:10px 12px}
+.cx .form button{justify-self:stretch;width:100%;min-height:48px;font:800 15px var(--maru);border:0;border-radius:999px;box-shadow:none;background:var(--ac);color:#fff}
+.cx .form button:active{translate:none;box-shadow:none}
+/* 2026-12-15 案2: 3ブロックのアコーディオン */
+.cx .cx-acc-lead{margin:0;font-size:13.5px;color:var(--sub)}
+.cx .cx-acc-lead b{color:var(--txt)}
+.cx .form .req{display:inline-block;font-size:10.5px;font-weight:800;line-height:1.5;color:var(--ac-deep);background:var(--ac-tint);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:1px}
+.cx .cx-blk{border:1.5px solid var(--line);border-radius:14px;min-width:0}
+.cx .cx-blk.open{border-color:var(--ac)}
+.cx .form .cx-bh{display:flex;align-items:center;gap:10px;width:100%;min-height:0;padding:12px 14px;background:transparent;color:var(--txt);border:0;border-radius:14px;text-align:left;cursor:default;font:inherit}
+.cx .acc .cx-bh{cursor:pointer}
+.cx .cx-bh .n{flex:none;width:26px;height:26px;border-radius:50%;background:#f4efee;color:var(--txt);font-weight:800;font-size:13px;line-height:1;display:grid;place-items:center}
+.cx .cx-blk.open .cx-bh .n{background:var(--ac);color:#fff}
+.cx .cx-blk.done .cx-bh .n{background:#1f9d55;color:#fff}
+.cx .cx-bh .tt{flex:1;min-width:0}
+.cx .cx-bh .tt b{display:block;font-size:14.5px;font-weight:800}
+.cx .cx-bh .tt span{display:block;font-size:12px;font-weight:400;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cx .cx-bh .cv{flex:none;font-size:12px;color:var(--sub);transition:transform .2s;display:none}
+.cx .acc .cx-bh .cv{display:block}
+.cx .cx-blk.open .cx-bh .cv{transform:rotate(180deg)}
+.cx .cx-bb{display:grid;gap:12px;padding:0 14px 14px}
+.cx .acc .cx-blk:not(.open) .cx-bb{display:none}
+.cx .form .cx-nx{display:none;justify-self:end;width:auto;min-height:40px;padding:8px 18px;font-size:13.5px;background:var(--txt)}
+.cx .acc .cx-nx{display:block}
+.cx .form .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+.cx .form .chips label{position:relative;display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;padding:8px 13px;font-weight:700;font-size:13px;line-height:1.2;cursor:pointer;background:#fff}
+.cx .form .chips input{position:absolute;opacity:0;width:1px;height:1px;margin:0;padding:0;border:0;pointer-events:none}
+.cx .form .chips label:has(input:checked){border-color:var(--ac);background:var(--ac-tint);color:var(--ac-deep)}
+.cx .form .chips label:has(input:checked):before{content:"✓";margin-right:5px}
+.cx .form .chips label:has(input:focus-visible){outline:2px solid var(--ac);outline-offset:2px}
+@media(min-width:600px) and (max-width:767px),(min-width:1024px){
+  .cx .cx-blk[data-blk="1"] .cx-bb{grid-template-columns:1fr 1fr}
+  .cx .cx-blk[data-blk="1"] .cx-nx{grid-column:1/-1}
+}
+.cx #mailFallback{margin-top:12px}
+
+/* ── FAQ（2列の折りたたみ） ── */
+.cx .faq{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;max-width:none;margin:0}
+@media(min-width:768px){.cx .faq{grid-template-columns:1fr 1fr;align-items:start}}
+.cx .faq details{background:#fff;border:1.5px solid var(--line);border-radius:14px;box-shadow:none;padding:0 16px}
+.cx .faq summary{padding:13px 0;font-size:14.5px;display:flex;justify-content:space-between;gap:10px}
+.cx .faq summary::after{content:"+";position:static;width:auto;height:auto;border:0;background:none;color:var(--ac);font:400 20px/1 var(--maru);display:block;flex:none}
+.cx .faq details[open] summary::after{content:"–"}
+.cx .faq details>p{padding:0 0 14px;border-top:0;font-size:14px;color:var(--sub)}
+.cx .faq-more{font-size:13px;color:var(--sub);margin-top:12px}
+.cx .faq-more a{color:var(--ac-deep);font-weight:800}
+
+/* ── OTA ── */
+.cx-ota{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:center}
+.cx-ota .lk{display:flex;gap:8px;flex-wrap:wrap}
+.cx-ota .lk .btn{min-height:42px;font-size:14px}
+@media(min-width:1100px){.cx-ota{grid-template-columns:minmax(0,1fr) auto}.cx-ota .lk{max-width:480px}}
+
+/* ── スマホ下部バー（ヒーローを過ぎたら出す） ── */
+.stickybar{display:none}
+@media(max-width:767px){
+  body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+  .stickybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;align-items:center;justify-content:space-between;gap:12px;
+    background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
+  .stickybar.on{transform:none;visibility:visible;transition:transform .25s ease}
+  .stickybar p{margin:0;line-height:1.25;font-size:13px;color:var(--sub);font-weight:700}
+  .stickybar p b{display:block;font-size:17px;color:var(--txt);font-family:var(--disp);font-weight:400}
+  .stickybar .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font-size:14px;white-space:nowrap;border:0;box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stickybar{transition:none}}
+</style>
+
+
+
+</head>
+<body>
+<div id="dbar" lang="ja"><b>確認用の下書き</b><nav><a href="../">トップ</a><a href="../akihabara-tour/#finale">秋葉原ツアー</a><a href="../private/#book">貸切ツアー</a><a href="../custom/#book" aria-current=page>カスタム</a></nav><small>カレンダーは本物です。試すのは日付までにしてください。時間を押すと、その枠が本番でも数分ふさがります。</small></div>
+<style>#dbar{background:#FFE24A;color:#171012;font:700 14px/1.6 "Hiragino Sans","Noto Sans JP",sans-serif;padding:9px 16px}#dbar nav{display:flex;flex-wrap:wrap;gap:2px 14px;margin:0}#dbar a{color:#171012;padding:4px 0}#dbar a[aria-current]{text-decoration:none;font-weight:900}#dbar small{display:block;font-weight:400;font-size:13px}
+#dtoast{position:fixed;left:16px;right:16px;bottom:80px;z-index:2000;background:#171012;color:#fff;font:700 14px/1.6 sans-serif;padding:12px 16px;border-radius:10px;text-align:center}</style>
+<script>(function(){var x=document.getElementById('dads');if(x&&/view=ads/.test(location.search)){x.textContent='ふつうに来た人の表示';x.href='?view=full'}
+function toast(m){var d=document.getElementById('dtoast');if(d)d.remove();d=document.createElement('div');d.id='dtoast';d.lang='ja';d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},2500)}
+document.addEventListener('click',function(e){var l=e.target.closest('a[href]');if(!l||l.host===location.host&&l.protocol!=='mailto:')return;e.preventDefault();toast('下書きなので、別のページへは移動しません')},true);
+document.addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();toast('下書きなので、送信はされません')},true);})();</script>
+
+
+<header class="site-head">
+  <div class="wrap in">
+    <a class="logo" href="../">ANIME <span>SENSEI</span></a>
+    <nav>
+      <a href="../">Tours</a>
+      <a href="../akihabara-tour/#learn">Learn</a>
+      <a href="https://www.animesenseijp.com/sensei/">Who's Yuuki?</a>
+      <a href="https://www.animesenseijp.com/tips/">Guides</a>
+      <a href="../akihabara-tour/#faq">FAQ</a>
+      <a class="btn-sm" href="#ask">Custom trip</a>
+    </nav>
+  </div>
+</header>
+
+<main class="cx">
+
+  <section class="page-head cx-head">
+    <div class="cx-hero">
+      <img src="https://www.animesenseijp.com/assets/img/custom-hero-c12-sp-20261215.webp" width="900" height="1250" loading="eager" fetchpriority="high" decoding="async" style="object-position:50% 0%" alt="Yuuki laughing with two guests on a sunny day on Chuo-dori, the main street of Akihabara">
+      <span class="cx-rate m"><b>&#9733; 4.97</b> · 178 Airbnb reviews</span>
+      <div class="w">
+        <p class="crumbs"><a href="../">Home</a> / <a href="../">Tours</a> / Private &amp; custom tours</p>
+        <div class="rt">
+          <h1>PRIVATE &amp;<br class="m"> CUSTOM TOURS.</h1>
+          <span class="cx-rate pc"><b>&#9733; 4.97</b> · 178 Airbnb reviews</span>
+        </div>
+        <div class="m">
+          <p class="cx-pr"><b>From &yen;18,000 per person, or &yen;45,000 per group.</b> Instant booking for half-day and one-day tours.</p>
+          <div class="ctas">
+            <a class="btn red" href="#shapes">See the three shapes &darr;</a>
+            <a class="btn o" href="#ask">Plan a longer trip</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="cx-strip pc">
+      <img src="https://www.animesenseijp.com/assets/img/custom-hero-c12-20261215.webp" width="1600" height="1067" loading="lazy" decoding="async" style="object-position:2% 50%" alt="Yuuki laughing with two guests on a sunny day on Chuo-dori, the main street of Akihabara">
+      <img src="https://www.animesenseijp.com/assets/img/ig-1.webp" width="526" height="700" loading="lazy" decoding="async" alt="A guest beaming with the anime badge she just found">
+      <img src="https://www.animesenseijp.com/assets/img/step4-gift.jpg" width="676" height="900" loading="lazy" decoding="async" alt="A couple holding the small gift Yuuki gives at the end of a tour">
+      <img src="https://www.animesenseijp.com/assets/img/ig-6.webp" width="526" height="700" loading="lazy" decoding="async" alt="Guests racing each other on an Akihabara arcade machine">
+      <img src="https://www.animesenseijp.com/assets/img/step2-shops.webp" width="676" height="900" loading="lazy" decoding="async" alt="A guest reaching for a Kirby plush keychain on a shop wall in Akihabara">
+      <img src="https://www.animesenseijp.com/assets/img/first-day-briefing.webp" width="1000" height="667" loading="lazy" decoding="async" alt="Yuuki explaining the menu to guests at a restaurant table">
+      <img src="https://www.animesenseijp.com/assets/img/ig-3.webp" width="526" height="700" loading="lazy" decoding="async" alt="Three guests laughing with street food on the tour">
+    </div>
+  </section>
+
+  <section class="cx-intro">
+    <div class="w">
+      <div>
+        <p class="lead" data-answer="true">Yes, you can book a private anime tour of Akihabara directly with a local guide. I'm Yuuki (Anime Sensei), a Tokyo Japanese teacher who has watched 1,500+ series, rated 4.97 on Airbnb from 178 reviews and 5.0 on Viator from 189 reviews. Every tour is only your group and me. Book a half-day or one-day tour instantly, or send me the form for a longer trip.</p>
+        <div class="pc">
+          <p class="cx-pr"><b>From &yen;18,000 per person, or &yen;45,000 per group.</b> Instant booking for half-day and one-day tours.</p>
+          <div class="ctas">
+            <a class="btn red" href="#shapes">See the three shapes &darr;</a>
+            <a class="btn o" href="#ask">Plan a longer trip</a>
+          </div>
+        </div>
+      </div>
+      <dl class="cx-facts">
+        <div><dt>Duration</dt><dd>3 to 4 hours, 4 or 6 hours, or several days</dd></div>
+        <div><dt>Start time</dt><dd>Your choice. Usually 10:00 to 13:00</dd></div>
+        <div><dt>Group</dt><dd>Your group only. 1 to 6 guests, up to 10</dd></div>
+        <div><dt>Meeting point</dt><dd>Your hotel lobby, any station, or the Akihabara meeting point</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec" id="shapes" style="padding-top:34px">
+    <div class="w">
+      <div class="sh"><div><p class="ey">Pick your shape</p><h2>THREE SHAPES. ONE GUIDE.</h2></div></div>
+      <div class="cx-sw" role="tablist" aria-label="Three shapes">
+        <button type="button" role="tab" data-i="0" aria-selected="true">Akihabara half-day</button>
+        <button type="button" role="tab" data-i="1" aria-selected="false">Private Tokyo day</button>
+        <button type="button" role="tab" data-i="2" aria-selected="false">Several days</button>
+      </div>
+      <div class="cx-shapes rail">
+        <article class="cx-card on" data-i="0">
+          <div class="ph"><img src="https://www.animesenseijp.com/assets/img/step2-shops.webp" width="676" height="900" loading="lazy" decoding="async" style="object-position:55% 20%" alt="A guest reaching for a Kirby plush keychain on a shop wall in Akihabara"></div>
+          <div class="bd">
+            <p class="meta">3–4 hours · Akihabara</p>
+            <h3>AKIHABARA HALF-DAY, PRIVATE</h3>
+            <p class="sell">3 to 4 hours inside Akihabara, tailored to the series you name.</p>
+            <ul>
+              <li><b>&yen;18,000 per person</b> for 1 to 2 guests</li>
+              <li><b>&yen;45,000 per group</b> for 3 to 4 guests</li>
+              <li><b>&yen;54,000 per group</b> for 5 to 6 guests</li>
+            </ul>
+            <a class="btn red wide" href="#book" data-pick="akiba">Check dates &amp; book</a>
+            <p class="small">Instant confirmation. Pay by card.</p>
+          </div>
+        </article>
+        <article class="cx-card" data-i="1">
+          <div class="ph"><img src="https://www.animesenseijp.com/assets/img/first-day-briefing.webp" width="1000" height="667" loading="lazy" decoding="async" alt="Yuuki explaining the menu to guests at a restaurant table"></div>
+          <div class="bd">
+            <p class="meta">4 or 6 hours · anywhere in Tokyo</p>
+            <h3>PRIVATE TOKYO DAY</h3>
+            <p class="sell">Anywhere in Tokyo: anime, food, first-day manners, or a mix.</p>
+            <ul>
+              <li><b>4 hours &yen;45,000</b> per group of 1 to 6</li>
+              <li><b>6 hours &yen;60,000</b> per group of 1 to 6</li>
+            </ul>
+            <a class="btn red wide" href="#book" data-pick="4h">Check dates &amp; book</a>
+            <p class="small">Book first, then I send three plan options within 24 hours.</p>
+          </div>
+        </article>
+        <article class="cx-card" data-i="2">
+          <div class="ph"><img src="https://www.animesenseijp.com/assets/img/akiba-street.webp" width="900" height="720" loading="lazy" decoding="async" alt="A couple with a taiyaki on the main street of Akihabara"><span class="flag">MOST FLEXIBLE</span></div>
+          <div class="bd">
+            <p class="meta">Your dates · whole trip</p>
+            <h3>SEVERAL DAYS, CUSTOM</h3>
+            <p class="sell">I write the whole trip for your dates.</p>
+            <ul>
+              <li>Guided days: <b>&yen;60,000 per day</b> (6 hours, 1 to 6 guests)</li>
+              <li>Plan only, no guiding: <b>&yen;15,000 per trip</b>, a written itinerary (PDF) for every day you spend on your own</li>
+              <li>7 to 10 guests: <b>&yen;8,000 per extra guest</b></li>
+            </ul>
+            <a class="btn wide" href="#ask">Send the form</a>
+            <p class="small">Plan within 24 hours. Pay by card once you approve it.</p>
+          </div>
+        </article>
+      </div>
+      <p class="note">All prices are per group unless marked per person. Meals, tickets and train fares are paid as you go.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="book">
+    <div class="w">
+      <div class="sh"><div><p class="ey">Pick a date</p><h2>CHECK DATES &amp; BOOK.</h2></div><p>Instant confirmation. Pay by card through Cal.com and Stripe. All times are Tokyo time (JST). In the calendar, grey days are open, red is your pick, and plain numbers are not available.</p></div>
+      <div class="booker">
+        <div class="bk-l">
+          <p class="bk-t">Your tour</p>
+          <div class="pv-tabs" role="tablist" aria-label="Tour">
+            <button type="button" role="tab" id="tab-akiba" data-tour="akiba" aria-selected="true">Akihabara half-day</button>
+            <button type="button" role="tab" id="tab-4h" data-tour="4h" aria-selected="false">Tokyo day, 4 hours</button>
+            <button type="button" role="tab" id="tab-6h" data-tour="6h" aria-selected="false">Tokyo day, 6 hours</button>
+          </div>
+          <div class="bk-guests" id="bkGuestRow">
+            <span class="lbl" id="bkGuestLbl">How many of you?</span>
+            <div class="chips" role="group" aria-labelledby="bkGuestLbl">
+              <button type="button" data-n="1" aria-pressed="false">1</button>
+              <button type="button" data-n="2" aria-pressed="true">2</button>
+              <button type="button" data-n="3" aria-pressed="false">3</button>
+              <button type="button" data-n="4" aria-pressed="false">4</button>
+              <button type="button" data-n="5" aria-pressed="false">5</button>
+              <button type="button" data-n="6" aria-pressed="false">6</button>
+            </div>
+          </div>
+          <p class="bk-price"><b id="bkTotal">&yen;36,000</b><span id="bkCalc">total, 2 people (&yen;18,000 each)</span></p>
+          <p class="bk-note">Pay in full when you book. Full refund if you cancel 7 or more days before the start, 50% at 3 to 6 days, no refund within 2 days or for a no-show. <span id="bkThen">Then tell me the series you love and I tailor the route.</span></p>
+          <a class="pv-ask" href="#ask">Several days or 7+ guests? Send the form instead &rarr;</a>
+        </div>
+        <div id="calMount" class="bk-mount"><div class="bk-setup">Loading the calendar&hellip;</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec t">
+    <div class="w">
+      <div class="sh"><div><p class="ey">The price</p><h2>WHAT'S IN THE PRICE.</h2></div></div>
+      <div class="cx-io">
+        <div>
+          <h3>Included</h3>
+          <ul>
+            <li>An itinerary designed with you before the day</li>
+            <li>Yuuki as your guide, the same person who planned it, never a substitute</li>
+            <li>Translation and ordering at every shop and counter</li>
+            <li>A restaurant shortlist, and reservations where needed</li>
+            <li>Messages before and after the day, with your questions answered</li>
+          </ul>
+        </div>
+        <div class="no">
+          <h3>Not included</h3>
+          <ul>
+            <li>Meals and drinks</li>
+            <li>Attraction or event tickets</li>
+            <li>Train and taxi fares</li>
+            <li>Anything you buy</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="w">
+      <div class="sh"><div><p class="ey">How it works</p><h2>THREE STEPS.</h2></div></div>
+      <div class="cx-steps">
+        <div class="cx-step">
+          <img src="https://www.animesenseijp.com/assets/img/ig-2.webp" width="526" height="700" loading="lazy" decoding="async" alt="">
+          <div class="bd"><p class="k">STEP 1</p><h3>Send the form</h3><p class="d">Three minutes, no account, no deposit. Your dates, your party, the series you love and what you'd hate to miss.</p></div>
+        </div>
+        <div class="cx-step">
+          <picture><source media="(min-width:768px)" srcset="/assets/img/step3-seichi.jpg"><img src="https://www.animesenseijp.com/assets/img/plan-sample.jpg" width="1287" height="909" loading="lazy" decoding="async" alt=""></picture>
+          <div class="bd"><p class="k">STEP 2</p><h3>Your plan arrives within 24 hours</h3><p class="d">A one-page plan with timeline, map and lunch shortlist. You reply with changes. When you're happy, I send a booking link and you pay by card through Cal.com and Stripe.</p></div>
+        </div>
+        <div class="cx-step">
+          <img src="https://www.animesenseijp.com/assets/img/step1-hello.webp" width="900" height="676" loading="lazy" decoding="async" alt="">
+          <div class="bd"><p class="k">STEP 3</p><h3>I guide you on the day</h3><p class="d">We meet and walk it together. Anything that goes sideways on the day, such as a closed shop, rain or tired kids, I re-route on the spot.</p></div>
+        </div>
+      </div>
+      <div class="cx-sample">
+        <a class="im" href="https://www.animesenseijp.com/assets/img/plan-sample.jpg" target="_blank" rel="noopener"><img src="https://www.animesenseijp.com/assets/img/plan-sample.jpg" width="1287" height="909" loading="lazy" decoding="async" alt="A one-page Tokyo day plan with a photo strip, a timeline from 9:30 to 14:30, two route maps, opening hours and a six-option lunch shortlist"></a>
+        <div>
+          <p class="ey">A sample plan</p>
+          <h3>What you receive.</h3>
+          <p class="small cap">A real one-page plan sent to a guest, with the hotel and personal details removed: timeline, route on a map, opening hours, a lunch shortlist.</p>
+          <ul>
+            <li>A timeline for the whole day, with how to get from each stop to the next.</li>
+            <li>The route on a map, with opening hours for every stop.</li>
+            <li>A lunch shortlist you choose from on the day.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec t">
+    <div class="w">
+      <div class="sh"><div><p class="ey">Example itineraries</p><h2>WHAT A PLAN LOOKS LIKE.</h2></div><p>Three real plans I built for guests this year, plus one example of the multi-day shape, with every personal detail stripped out. Yours will look nothing like these. That's the point.</p></div>
+      <div class="rail cx-exr">
+        <article class="cx-ex">
+          <img src="https://www.animesenseijp.com/assets/img/explore-feature.jpg" width="1500" height="1200" loading="lazy" decoding="async" alt="A guest holding several volumes of Shaman King in a second-hand manga shop in Akihabara">
+          <div class="bd">
+            <p class="tg">Family of 3 · USA</p>
+            <h3>RETRO GAMES &amp; SHONEN</h3>
+            <p class="sell">Named: Jujutsu Kaisen, Death Note, Vinland Saga, Demon Slayer, plus console games. Asked for a shrine and a few survival phrases.</p>
+            <details><summary>10:00 to 14:30 · see the plan</summary>
+              <ol>
+                <li><b>10:00</b> Meet at Akihabara station</li>
+                <li><b>10:15</b> Prize-figure floor</li>
+                <li><b>11:00</b> Retro arcade</li>
+                <li><b>11:45</b> Second-hand console shops</li>
+                <li><b>12:30</b> Lunch</li>
+                <li><b>13:30</b> Anime apparel</li>
+                <li><b>14:00</b> Kanda Myojin shrine</li>
+                <li><b>14:30</b> Done</li>
+              </ol>
+              <div class="kv"><p><b>Food</b> Soba counter, a set-meal restaurant, or yakiniku with a private room for the family</p><p><b>Extra</b> A ten-minute survival-Japanese warm-up at the start, because they asked</p></div>
+            </details>
+          </div>
+        </article>
+        <article class="cx-ex">
+          <img src="https://www.animesenseijp.com/assets/img/explore-street.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="A tour group outside the Animate store in Akihabara, one of the shops that stocks fan art and badges">
+          <div class="bd">
+            <p class="tg">Family of 3 · Canada · 5 hours</p>
+            <h3>FEMALE-ORIENTED FANDOM + A MAID CAFÉ</h3>
+            <p class="sell">Named: Hunter x Hunter, The Promised Neverland, My Hero Academia, Twisted Wonderland, Bungo Stray Dogs, Black Butler, Ouran High School Host Club.</p>
+            <details><summary>13:00 to 18:00 · see the plan</summary>
+              <ol>
+                <li><b>13:00</b> Café meeting point</li>
+                <li><b>13:20</b> Prize figures</li>
+                <li><b>14:00</b> Fan-art and badge shops</li>
+                <li><b>15:00</b> Arcade</li>
+                <li><b>15:45</b> Retro consoles</li>
+                <li><b>16:30</b> Anime apparel</li>
+                <li><b>17:00</b> Maid café with live show</li>
+                <li><b>18:00</b> Done</li>
+              </ol>
+              <div class="kv"><p><b>Food</b> Set meals, conveyor-belt sushi, or a famous omelette shop</p><p><b>Shape</b> Ending on the café show so the day finishes on a high</p></div>
+            </details>
+          </div>
+        </article>
+        <article class="cx-ex">
+          <img src="https://www.animesenseijp.com/assets/img/step3-seichi.jpg" width="676" height="900" loading="lazy" decoding="async" alt="Guests on the escalator inside Akihabara Radio Kaikan, the tower full of figure shops">
+          <div class="bd">
+            <p class="tg">Couple · USA · 5 hours</p>
+            <h3>ONE SERIES, ONE VOCALOID, ONE VEGETARIAN</h3>
+            <p class="sell">Named: Jujutsu Kaisen and Hatsune Miku. One of the two eats no meat, which decided every food stop.</p>
+            <details><summary>10:00 to 15:00 · see the plan</summary>
+              <ol>
+                <li><b>10:00</b> Meet</li>
+                <li><b>10:15</b> Figure shops</li>
+                <li><b>11:30</b> Rhythm-game arcade floor</li>
+                <li><b>12:30</b> Vegetarian lunch</li>
+                <li><b>14:00</b> Photo stop at the preserved old station platform</li>
+                <li><b>15:00</b> Done</li>
+              </ol>
+              <div class="kv"><p><b>Food</b> Three vetted options that can actually feed a vegetarian, not just "we have salad"</p><p><b>Shape</b> Unhurried, heavy on photos</p></div>
+            </details>
+          </div>
+        </article>
+        <article class="cx-ex">
+          <img src="https://www.animesenseijp.com/assets/img/plush-wall.jpg" width="900" height="676" loading="lazy" decoding="async" alt="A wall of plush toys in an Akihabara shop">
+          <div class="bd">
+            <p class="tg">Couple · 3 days · 1 guided day</p>
+            <span class="xn">EXAMPLE OF THE MULTI-DAY SHAPE</span>
+            <h3>ONE GUIDED DAY, TWO WRITTEN PLANS</h3>
+            <p class="sell">One day with me, and a written plan for the two days on your own.</p>
+            <details><summary>3 days · see the plan</summary>
+              <ol>
+                <li><b>Day 1</b> Guided Akihabara, 11:00 to 16:00</li>
+                <li><b>Day 2</b> Written plan: Nakano Broadway and Ikebukuro (Animate flagship, Pok&eacute;mon Center Mega Tokyo)</li>
+                <li><b>Day 3</b> Written plan: Ghibli Museum (tickets bought in advance) and Shibuya</li>
+              </ol>
+              <div class="kv"><p><b>Price</b> &yen;60,000 for the guided day, &yen;15,000 for the written plans</p></div>
+            </details>
+          </div>
+        </article>
+      </div>
+      <p class="note">Details are anonymised: no names, no dates, no booking references. If you'd rather your own plan never appears here even anonymously, just say so in the form.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="w">
+      <div class="sh"><div><p class="ey">Good to know</p><h2>GOOD TO KNOW.</h2></div></div>
+      <div class="cx-gtk">
+        <table>
+          <caption>Cancellation and changes</caption>
+          <tbody>
+            <tr><th scope="row">7 or more days before the start</th><td>Full refund.</td></tr>
+            <tr><th scope="row">3 to 6 days before the start</th><td>50% refund.</td></tr>
+            <tr><th scope="row">Within 2 days, or a no-show</th><td>No refund.</td></tr>
+            <tr><th scope="row">Need a different date</th><td>Free if I'm available. Message me instead of cancelling.</td></tr>
+            <tr><th scope="row">If I cancel for any reason, illness, typhoon</th><td>Full refund — for a typhoon you can choose a full refund or to reschedule instead.</td></tr>
+          </tbody>
+        </table>
+        <ul>
+          <li><b>Book 2 to 4 weeks ahead.</b> Popular weeks fill a month ahead.</li>
+          <li><b>Kids, strollers, dietary needs and mobility</b> are planned around. Tell me in the form.</li>
+          <li><b>You only need English.</b> I translate everything else.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec t">
+    <div class="w">
+      <div class="sh"><div><p class="ey">From the tours</p><h2>DAYS LIKE THESE.</h2></div><p>Real days in Akihabara: the finds, the food, the arcade races. <a href="https://www.instagram.com/yukianimesensei/" target="_blank" rel="noopener"><b>Follow @yukianimesensei</b></a></p></div>
+      <div class="cx-ig">
+        <a href="https://www.instagram.com/yukianimesensei/" target="_blank" rel="noopener"><img src="https://www.animesenseijp.com/assets/img/ig-1.webp" width="526" height="700" loading="lazy" decoding="async" alt="A guest beaming with the anime badge she just found"></a>
+        <a href="https://www.instagram.com/yukianimesensei/" target="_blank" rel="noopener"><img src="https://www.animesenseijp.com/assets/img/ig-2.webp" width="526" height="700" loading="lazy" decoding="async" alt="Guests with a crepe, throwing a peace sign in Akihabara"></a>
+        <a href="https://www.instagram.com/yukianimesensei/" target="_blank" rel="noopener"><img src="https://www.animesenseijp.com/assets/img/ig-3.webp" width="526" height="700" loading="lazy" decoding="async" alt="Three guests laughing with street food on the tour"></a>
+        <a href="https://www.instagram.com/yukianimesensei/" target="_blank" rel="noopener"><img src="https://www.animesenseijp.com/assets/img/ig-4.webp" width="526" height="700" loading="lazy" decoding="async" alt="Guests at a themed cafe stop during the tour"></a>
+        <a href="https://www.instagram.com/yukianimesensei/" target="_blank" rel="noopener"><img src="https://www.animesenseijp.com/assets/img/ig-5.webp" width="526" height="700" loading="lazy" decoding="async" alt="A guest eyeing the plush prizes in a claw machine"></a>
+        <a href="https://www.instagram.com/yukianimesensei/" target="_blank" rel="noopener"><img src="https://www.animesenseijp.com/assets/img/ig-6.webp" width="526" height="700" loading="lazy" decoding="async" alt="Guests racing each other on an Akihabara arcade machine"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="ask">
+    <div class="w">
+      <div class="sh"><div><p class="ey">The only form</p><h2>TELL ME ABOUT YOUR TRIP.</h2></div><p>Only your name and email are required. The more you tell me, the closer the first plan is to what you want. I reply personally, usually within a day. You're writing to me, not to a team, and I'm the one who meets you on the day.</p></div>
+      <div class="cx-fm">
+        <div class="cx-side">
+          <img src="https://www.animesenseijp.com/assets/img/sensei-pro-20261215.webp" width="900" height="900" loading="lazy" decoding="async" alt="Yuuki, Anime Sensei, guiding guests through Akihabara">
+          <div class="rv">
+            <a href="https://www.airbnb.com/experiences/386416" target="_blank" rel="noopener">4.97★ on Airbnb, 178 reviews</a>
+            <a href="https://www.viator.com/tours/Tokyo/Akiba-Tailor-made-Tour-for-Anime-Fans/d334-176858P1" target="_blank" rel="noopener">5.0★ on Viator, 189 reviews</a>
+            <a href="https://www.getyourguide.com/tokyo-l193/akihabara-tailor-made-tour-for-anime-fans-t708709/" target="_blank" rel="noopener">Listed on GetYourGuide</a>
+          </div>
+        </div>
+        <div>
+      
+      <form class="form" id="tripForm">
+        <p class="cx-acc-lead"><b>3 short parts.</b> Only part 1 is required.</p>
+        
+        <section class="cx-blk open" data-blk="1">
+          <button type="button" class="cx-bh" aria-expanded="true"><span class="n">1</span><span class="tt"><b>About you</b><span>Name and email · required</span></span><span class="cv" aria-hidden="true">▼</span></button>
+          <div class="cx-bb">
+            <div class="field">
+              <label for="f-name">Your name<span class="req">Required</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Email<span class="req">Required</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <button type="button" class="cx-nx">Next →</button>
+          </div>
+        </section>
+        <section class="cx-blk" data-blk="2">
+          <button type="button" class="cx-bh" aria-expanded="false"><span class="n">2</span><span class="tt"><b>Your trip</b><span>When, who, what you want · optional</span></span><span class="cv" aria-hidden="true">▼</span></button>
+          <div class="cx-bb">
+            <div class="field">
+              <label for="f-dates">When <span class="hint">dates in Japan, even roughly, and how many nights</span></label>
+              <div class="row2">
+                <input id="f-dates" name="dates" type="text" placeholder="mid-January" aria-label="When">
+                <input id="f-nights" name="nights" type="number" min="1" max="60" inputmode="numeric" placeholder="Nights" aria-label="Nights in Japan">
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-party">How many <span class="hint">and kids' ages if any</span></label>
+              <div class="row2">
+                <input id="f-party" name="party_size" type="number" min="1" max="20" inputmode="numeric" placeholder="2" aria-label="How many people">
+                <input id="f-kids" name="kids" type="text" placeholder="Kids' ages" aria-label="Kids' ages if any">
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-stay">Where you're staying</label>
+              <input id="f-stay" name="stay" type="text" placeholder="Shinjuku, or not booked yet">
+            </div>
+            <fieldset>
+              <legend>What you want <span class="hint">tap any</span></legend>
+              <div class="chips">
+                <label><input type="checkbox" name="want" value="Akihabara half-day">Akihabara half-day</label>
+                <label><input type="checkbox" name="want" value="A guided Tokyo day">A guided Tokyo day</label>
+                <label><input type="checkbox" name="want" value="Several guided days">Several guided days</label>
+                <label><input type="checkbox" name="want" value="Plan only (written itinerary)">Plan only (written itinerary)</label>
+                <label><input type="checkbox" name="want" value="Not sure yet">Not sure yet</label>
+              </div>
+            </fieldset>
+            <button type="button" class="cx-nx">Next →</button>
+          </div>
+        </section>
+        <section class="cx-blk" data-blk="3">
+          <button type="button" class="cx-bh" aria-expanded="false"><span class="n">3</span><span class="tt"><b>Make it yours</b><span>What you love, budget, diet · optional</span></span><span class="cv" aria-hidden="true">▼</span></button>
+          <div class="cx-bb">
+            <div class="field">
+              <label for="f-love">What do you love?</label>
+              <textarea id="f-love" name="love" rows="3" placeholder="Dragon Ball, retro games, and anything you want to do or I should know"></textarea>
+            </div>
+            <div class="field">
+              <label for="f-budget">Budget per guided day</label>
+              <select id="f-budget" name="budget">
+                <option>Not sure</option>
+                <option>Around ¥45,000 to ¥60,000</option>
+                <option>¥60,000 to ¥100,000</option>
+                <option>¥100,000 and up</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-notes">Diet, mobility, anything I should know</label>
+              <input id="f-notes" name="notes" type="text">
+            </div>
+            <div class="field">
+              <label for="f-source">How did you hear about me</label>
+              <select id="f-source" name="source">
+                <option value="">Choose one</option>
+                <option>Google</option>
+                <option>AI assistant (ChatGPT, Claude, Perplexity, Copilot)</option>
+                <option>Airbnb</option>
+                <option>Viator or GetYourGuide</option>
+                <option>Instagram or TikTok or YouTube</option>
+                <option>A friend</option>
+                <option>I toured with you before</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+        </section>
+        <div aria-hidden="true" style="position:absolute;left:-9999px;height:0;overflow:hidden">
+          <label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <button type="submit" id="tripSubmit">Send my trip →</button>
+        <p class="lead prose" id="tripSent" role="status" hidden><b>Sent ✓. Yuuki will reply within 24h.</b></p>
+        <p class="note">What happens to what you send is written up in the
+          <a href="https://www.animesenseijp.com/privacy/">privacy policy</a>. Forms make you nervous? Just email
+          <a href="mailto:hello@animesenseijp.com?subject=Custom%20trip%20enquiry">hello@animesenseijp.com</a>
+          with the same details.</p>
+      </form>
+
+      <div class="form" id="mailFallback" hidden>
+        <p class="lead prose">Sorry, the form couldn't send just now. Please
+          <a id="mailFallbackLink" href="mailto:hello@animesenseijp.com?subject=Custom%20trip%20enquiry">email it to hello@animesenseijp.com</a>
+          instead, or copy the text below into any email.</p>
+        <textarea id="mailFallbackText" readonly rows="12" style="width:100%"></textarea>
+        <button type="button" id="mailFallbackCopy">Copy this text</button>
+      </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec t" id="faq">
+    <div class="w">
+      <div class="sh"><div><p class="ey">Questions</p><h2>PRIVATE TOURS, ANSWERED.</h2></div></div>
+      <div class="faq">
+        <details><summary>How much does a custom anime tour cost?</summary><p>There are three shapes. The Akihabara half-day (3 to 4 hours) is ¥18,000 per person for 1 to 2 guests, ¥45,000 per group for 3 to 4, or ¥54,000 per group for 5 to 6. A private Tokyo day is ¥45,000 for 4 hours or ¥60,000 for 6 hours, per group of 1 to 6. For several days, each guided day is ¥60,000 (6 hours, 1 to 6 guests), and a written plan with no guiding is ¥15,000 per trip. Groups of 7 to 10 pay ¥8,000 per extra guest. Meals, tickets and train fares are paid as you go.</p></details>
+        <details><summary>What is the difference between the three shapes?</summary><p>The Akihabara half-day is 3 to 4 hours inside Akihabara, tailored to the series you name, and you can book it instantly. The private Tokyo day is 4 or 6 hours anywhere in Tokyo: anime, food, first-day manners, or a mix. The multi-day shape is for longer trips: I write the whole itinerary for your dates, guide some days, and give you a written plan for the days you spend on your own.</p></details>
+        <details><summary>Can you plan for kids, families or dietary needs?</summary><p>Yes. The example plans on this page include a family of three with a ten-minute survival-Japanese warm-up and a couple where one eats no meat, which decided every food stop. Tell me ages, mobility and diet in the form and the route is built around them.</p></details>
+        <details><summary>Is the tour in English?</summary><p>Yes, fully in English. I'm a professional Japanese teacher, so I translate shop signs, menus and conversations as we go. You don't need any Japanese.</p></details>
+        <details><summary>Can I book on Viator, Airbnb or GetYourGuide instead?</summary><p>Yes — the Akihabara tour is listed on Airbnb, Viator and GetYourGuide if you prefer to pay through a platform you trust. Booking direct here means you plan with me before the day and can move your date free of charge when I'm available. Prices and cancellation terms differ by platform.</p></details>
+        <details><summary>What if I need to cancel or change the date?</summary><p>A full refund if you cancel 7 or more days before the start, a 50% refund for 3 to 6 days before, and no refund within 2 days of the start or for a no-show. Need a different date instead? Message me rather than cancelling: if I'm free, moving your booking costs nothing. If I have to cancel for any reason on my side, including severe weather, you get everything back — and for a typhoon, you can choose a full refund or to reschedule instead.</p></details>
+        <details><summary>How far ahead should I book?</summary><p>Two to four weeks ahead is comfortable. Popular weeks fill a month ahead. Last-minute dates are sometimes possible, so check the calendar or send me a message.</p></details>
+        <details><summary>Will Yuuki personally guide our tour?</summary><p>Yes, always. I plan it and I guide it. I don't hand tours to other guides.</p></details>
+      </div>
+      <p class="faq-more">More questions (tipping, cash, rain, toilets, shipping) are answered in the <a href="../akihabara-tour/#faq">main FAQ</a>.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="w">
+      <div class="cx-ota">
+        <div>
+          <p class="ey">Prefer a booking site</p>
+          <h2 style="font-size:clamp(24px,3.4vw,34px)">OR BOOK THROUGH AN OTA.</h2>
+          <p class="small" style="margin-top:8px;max-width:640px;font-size:14px">If you'd rather pay through a platform you already trust, book the
+            standard Akihabara tour there and tell me your wishes afterwards. I'll still tailor the day.
+            Coming direct means we plan the day together before you arrive, and moving your date costs nothing when I'm free.</p>
+        </div>
+        <div class="lk">
+          <a class="btn red" href="#ask">Send the form instead →</a>
+          <a class="btn o" href="https://www.airbnb.com/experiences/386416" target="_blank" rel="noopener">Book on Airbnb</a>
+          <a class="btn o" href="https://www.viator.com/tours/Tokyo/Akiba-Tailor-made-Tour-for-Anime-Fans/d334-176858P1" target="_blank" rel="noopener">Book on Viator</a>
+          <a class="btn o" href="https://www.getyourguide.com/tokyo-l193/akihabara-tailor-made-tour-for-anime-fans-t708709/" target="_blank" rel="noopener">Book on GetYourGuide</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="stickybar" id="stickyBar" aria-hidden="true">
+  <p><b>From &yen;18,000</b>per person</p>
+  <a class="btn red" href="#book" tabindex="-1">Check dates</a>
+</div>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p class="h">ANIME SENSEI</p>
+        <p>Personalized anime tours &amp; online Japanese lessons with a real Tokyo otaku.</p>
+        <p>Serving Akihabara &amp; Tokyo, Japan · Online lessons worldwide</p>
+        <a href="mailto:hello@animesenseijp.com">hello@animesenseijp.com</a>
+      </div>
+      <div>
+        <p class="h">TOURS</p>
+        <a href="../">All tours</a>
+        <a href="https://www.animesenseijp.com/tours/first-day/">Tokyo First Day Tour</a>
+        <a href="../akihabara-tour/">Akihabara anime tour</a>
+        <a href="../private/">Private Tokyo tour</a>
+        <a href="../custom/">Private &amp; custom tours</a>
+      </div>
+      <div>
+        <p class="h">EXPLORE</p>
+        <a href="https://www.animesenseijp.com/sensei/">Who's Yuuki?</a>
+        <a href="https://www.animesenseijp.com/tips/">Guides to Tokyo</a>
+        <a href="https://www.animesenseijp.com/kit/">Yuuki's Japan Kit</a>
+        <a href="../akihabara-tour/#faq">FAQ</a>
+      </div>
+      <div>
+        <p class="h">THE SMALL PRINT</p>
+        <a href="https://www.animesenseijp.com/terms/">Booking terms</a>
+        <a href="https://www.animesenseijp.com/privacy/">Privacy policy</a>
+      </div>
+    </div>
+    <p class="legal">© <span id="yr">2026</span> Anime Sensei · Adventure in Akihabara with Anime · Made with ♥ in Tokyo</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// 2026-12-15 案2「3ブロックに区切る」: 開くのは1つずつ。Next で ✓＋入れた中身を見出しに出して次を開く。
+// 閉じた箱の必須が空のまま送ろうとしたら、その箱を開いてからブラウザの必須チェックに任せる。
+(function () {
+  var form = document.getElementById('tripForm');
+  if (!form) return;
+  var blks = [].slice.call(form.querySelectorAll('.cx-blk'));
+  if (!blks.length) return;
+  form.classList.add('acc');
+  function open(i) {
+    blks.forEach(function (b, j) {
+      b.classList.toggle('open', j === i);
+      b.querySelector('.cx-bh').setAttribute('aria-expanded', j === i ? 'true' : 'false');
+    });
+  }
+  function summary(b) {
+    var FMT = { nights: '{} nights', party_size: '{} people', kids: 'kids {}' };
+    var v = [].slice.call(b.querySelectorAll('input[type=text],input[type=email],input[type=number],textarea'))
+      .map(function (x) { var s = x.value.trim(); return s && FMT[x.name] ? FMT[x.name].replace('{}', s) : s; }).filter(Boolean);
+    [].slice.call(b.querySelectorAll('input[type=checkbox]:checked')).forEach(function (x) { v.push(x.value); });
+    [].slice.call(b.querySelectorAll('select')).forEach(function (s) { if (s.selectedIndex > 0) v.push(s.value); });
+    var sp = b.querySelector('.tt span');
+    if (!b.dataset.orig) b.dataset.orig = sp.textContent;
+    if (v.length) { sp.textContent = v.join(' · '); b.classList.add('done'); b.querySelector('.n').textContent = '✓'; }
+    else { sp.textContent = b.dataset.orig; b.classList.remove('done'); b.querySelector('.n').textContent = b.dataset.blk; }
+  }
+  blks.forEach(function (b, i) {
+    b.querySelector('.cx-bh').addEventListener('click', function () {
+      if (b.classList.contains('open')) { summary(b); b.classList.remove('open'); b.querySelector('.cx-bh').setAttribute('aria-expanded', 'false'); }
+      else { blks.forEach(function (x) { if (x.classList.contains('open')) summary(x); }); open(i); }
+    });
+    var nx = b.querySelector('.cx-nx');
+    if (nx) nx.addEventListener('click', function () {
+      var bad = [].slice.call(b.querySelectorAll('input,select,textarea')).filter(function (x) { return !x.checkValidity(); })[0];
+      if (bad) { bad.reportValidity(); return; }
+      summary(b); open(i + 1);
+      var nb = blks[i + 1];
+      if (nb && nb.getBoundingClientRect().top < 0) nb.scrollIntoView({ block: 'start' });
+    });
+  });
+  function openInvalid() {
+    var bad = form.querySelector(':invalid:not(fieldset):not(form)');
+    if (!bad) return;
+    var b = bad.closest('.cx-blk');
+    if (b && !b.classList.contains('open')) open(blks.indexOf(b));
+  }
+  var sb = document.getElementById('tripSubmit');
+  if (sb) sb.addEventListener('click', openInvalid);
+  form.addEventListener('invalid', function (e) {
+    var b = e.target.closest && e.target.closest('.cx-blk');
+    if (b && !b.classList.contains('open')) open(blks.indexOf(b));
+  }, true);
+})();
+
+// /api/contact へ POST（KV保存→Gmail）。失敗時だけ mailto を予備として出す。
+// ブラウザの必須チェックを通ったあとにだけ submit が発火するので、検証は素のHTMLに任せている。
+(function () {
+  var form = document.getElementById('tripForm');
+  if (!form) return;
+  var LABELS = {
+    name: 'Name', email: 'Email', dates: 'Dates in Japan', nights: 'Nights in Japan',
+    party_size: 'How many', kids: "Kids' ages", stay: 'Staying at', want: 'What they want',
+    love: 'What they love / want to do', budget: 'Budget per guided day',
+    notes: 'Diet, mobility, other notes', source: 'How they heard about me'
+  };
+  // checkbox（want）は複数値なので getAll で ", " 連結。他は従来どおり1値
+  function val(data, k) {
+    return data.getAll(k).map(function (x) { return String(x).trim(); }).filter(Boolean).join(', ');
+  }
+  // 流入元（全ページの差し込みJSが保存したもの）＋GA4 の client_id/session_id。contact-worker が推定流入元を判定する
+  function attribution() {
+    var a = {};
+    try {
+      a.first = JSON.parse(localStorage.getItem('as_ft') || 'null');
+      a.last = JSON.parse(sessionStorage.getItem('as_lt') || 'null');
+      a.pages = JSON.parse(localStorage.getItem('as_hist') || '[]');
+    } catch (e) {}
+    if (!a.last) a.last = { landing: location.href, referrer: document.referrer, at: new Date().toISOString() };
+    var c = document.cookie, m = /(?:^|; )_ga=GA\d\.\d\.(\d+\.\d+)/.exec(c), s = /(?:^|; )_ga_KV9Y7VJRVX=GS\d\.\d\.s?(\d+)/.exec(c);
+    a.ga_client_id = m ? m[1] : '';
+    a.ga_session_id = s ? s[1] : '';
+    a.lang = navigator.language || '';
+    try { a.tz = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) {}
+    a.ua = navigator.userAgent;
+    return a;
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var data = new FormData(form), lines = [];
+    Object.keys(LABELS).forEach(function (k) {
+      var v = val(data, k);
+      if (v) lines.push(LABELS[k] + ': ' + v);
+    });
+    var body = lines.join('\n\n');
+    var subject = 'Custom trip enquiry: ' + ((data.get('name') || '').trim() || 'no name given');
+    var btn = document.getElementById('tripSubmit');
+    var payload = { message: body, website: data.get('website') || '' };
+    Object.keys(LABELS).forEach(function (k) { payload[k] = val(data, k); });
+    payload.attr = attribution();
+    var lead = {};
+    btn.disabled = true; btn.textContent = 'Sending...';
+    fetch('/api/contact', { method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(payload) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw 0; lead = j; }); })
+      .then(function () {
+        btn.hidden = true;
+        document.getElementById('tripSent').hidden = false;
+        // 同じブラウザの gtag から送るので client_id で問い合わせ（lead_key=KVキー）と訪問が1対1につながる
+        if (window.gtag) {gtag('event', 'generate_lead', { form: 'tripForm', page_path: location.pathname,
+          source_guess: lead.source || '', lead_key: lead.key || '' });window.fbq && fbq('trackCustom','generate_lead');window.fbq && fbq('track','Lead');};
+      })
+      .catch(function () {
+        btn.disabled = false; btn.textContent = 'Send my trip →';
+        var fallback = document.getElementById('mailFallback');
+        document.getElementById('mailFallbackText').value = body;
+        document.getElementById('mailFallbackLink').href = 'mailto:hello@animesenseijp.com?subject=' +
+          encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        fallback.hidden = false;
+        fallback.scrollIntoView({ block: 'nearest' });
+      });
+  });
+  // 他ページのボタンから ?tour=first-day で来たら、希望欄に申し込み内容を入れておく
+  var n = parseInt(new URLSearchParams(location.search).get('n'), 10), party = document.getElementById('f-party');
+  if (n > 0 && party && !party.value) party.value = n;
+  var PRESET = { 'akiba': "I'd like to book the Akihabara anime tour. Our dates: ", 'group': "I'd like to book the Akihabara anime tour for my group (one price for the whole group). Our dates: ", 'private': "I'd like a private Tokyo tour (4 or 6 hours). My question: ", 'first-day': "I'd like to book the Tokyo First Day Tour (manners class in Asakusa).",
+    'multi': "I'd like a custom plan for several days. ", 'plan': "I'd like a written plan only, no guiding. " };
+  // ?tour= に合わせて「What you want」の箱も1つチェックしておく
+  var TICK = { 'akiba': 'Akihabara half-day', 'group': 'Akihabara half-day', 'private': 'A guided Tokyo day', 'multi': 'Several guided days', 'plan': 'Plan only (written itinerary)' };
+  var tourKey = new URLSearchParams(location.search).get('tour');
+  var preset = PRESET[tourKey];
+  if (TICK[tourKey]) Array.prototype.forEach.call(form.querySelectorAll('input[name=want]'), function (c) { if (c.value === TICK[tourKey]) c.checked = true; });
+  var want = document.getElementById('f-love');
+  if (preset && want && !want.value) want.value = preset;
+  document.getElementById('mailFallbackCopy').addEventListener('click', function () {
+    var ta = document.getElementById('mailFallbackText');
+    ta.select();
+    navigator.clipboard.writeText(ta.value).then(function () {
+      this.textContent = 'Copied';
+    }.bind(this), function () { document.execCommand('copy'); });
+  });
+})();
+
+// 予約カード: ツアーと人数を選ぶ → そのCal.comイベントを埋め込む。tours/private と index.html の予約カードと同じブートストラップ。
+(function(){
+  var CAL_USER = 'animesensei';
+  var CAL_EVENTS = {1:'akiba-anime-tour', 2:'akiba-anime-tour-2', 3:'akiba-anime-tour-3',
+    4:'akiba-anime-tour-4', 5:'akiba-anime-tour-5', 6:'akiba-anime-tour-6'};
+  var EV = {'4h':'private-tour-4h', '6h':'private-tour-6h'};
+  var THEN = {akiba:'Then tell me the series you love and I tailor the route.', '4h':'Then I send you three plan options within 24 hours.', '6h':'Then I send you three plan options within 24 hours.'};
+  var mount = document.getElementById('calMount'), book = document.getElementById('book');
+  if(!mount || !book) return;
+  var tour = 'akiba', guests = 2, near = false, shown = '';
+  function slug(){ return tour === 'akiba' ? CAL_EVENTS[guests] : EV[tour]; }
+  function yen(v){ return '¥' + v.toLocaleString('en-US'); }
+  function setup(msg){ mount.innerHTML = '<div class="bk-setup">' + msg + '</div>'; }
+  function bootCal(){
+    if(window.Cal) return;
+    (function(C,A,L){ var p=function(a,ar){a.q.push(ar);}; var d=C.document;
+      C.Cal = C.Cal || function(){ var cal=C.Cal, ar=arguments;
+        if(!cal.loaded){ cal.ns={}; cal.q=cal.q||[];
+          d.head.appendChild(d.createElement('script')).src=A; cal.loaded=true; }
+        if(ar[0]===L){ var api=function(){p(api,arguments);}; var ns=ar[1]; api.q=api.q||[];
+          if(typeof ns==='string'){ cal.ns[ns]=cal.ns[ns]||api; p(cal.ns[ns],ar); p(cal,['initNamespace',ns]); }
+          else p(cal,ar); return; }
+        p(cal,ar); };
+    })(window,'https://app.cal.com/embed/embed.js','init');
+    window.Cal('init',{origin:'https://cal.com'});
+    window.Cal('on',{action:'bookingSuccessful',callback:function(){
+      if(window.gtag) {gtag('event','book_direct',{platform:'direct',tour:tour,guests:tour==='akiba'?guests:undefined});window.fbq && fbq('trackCustom','book_direct');window.fbq && fbq('track','InitiateCheckout',{currency:'JPY',value:15000});}; }});
+    window.Cal('ui',{theme:'light',layout:'month_view',hideEventTypeDetails:true,
+      styles:{branding:{brandColor:'#E0342A'}},cssVarsPerTheme:{light:{'cal-brand':'#E0342A'}}});
+  }
+  function guard(){
+    setTimeout(function(){
+      if(mount.querySelector('iframe')) return;
+      setup('Could not load the calendar. <a href="#ask">Send me the form instead &rarr;</a>');
+    }, 4000);
+  }
+  function render(){
+    var total, calc;
+    ['akiba','4h','6h'].forEach(function(k){ document.getElementById('tab-'+k).setAttribute('aria-selected', k===tour); });
+    document.getElementById('bkGuestRow').hidden = tour !== 'akiba';
+    Array.prototype.forEach.call(book.querySelectorAll('[data-n]'), function(b){ b.setAttribute('aria-pressed', +b.dataset.n === guests); });
+    if(tour === 'akiba'){
+      if(guests === 1){ total = 18000; calc = 'per person'; }
+      else if(guests === 2){ total = 36000; calc = 'total, 2 people (¥18,000 each)'; }
+      else if(guests <= 4){ total = 45000; calc = 'per group of ' + guests; }
+      else { total = 54000; calc = 'per group of ' + guests; }
+    } else { total = tour === '4h' ? 45000 : 60000; calc = 'per group, 1 to 6 people'; }
+    document.getElementById('bkTotal').textContent = yen(total);
+    document.getElementById('bkCalc').textContent = calc;
+    document.getElementById('bkThen').textContent = THEN[tour];
+    if(!near) return;
+    var s = slug();
+    if(s === shown) return;
+    shown = s;
+    bootCal();
+    mount.innerHTML = '';
+    window.Cal('inline', {elementOrSelector:'#calMount', calLink: CAL_USER + '/' + s,
+      config:Object.assign({theme:'light', locale:'en'}, tour === 'akiba' ? {notes: guests + ' guests'} : {}, window.asCalMeta && asCalMeta())});
+    guard();
+  }
+  book.addEventListener('click', function(e){
+    var t = e.target.closest('[data-tour]'), n = e.target.closest('[data-n]');
+    if(t) tour = t.dataset.tour;
+    else if(n) guests = +n.dataset.n;
+    else return;
+    render();
+  });
+  // shape cards: pick the tab, keep the current guest count
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-pick]');
+    if(!b) return;
+    tour = b.dataset.pick; near = true; render();
+  });
+  render();
+  if('IntersectionObserver' in window){
+    var o = new IntersectionObserver(function(es){ if(es[0].isIntersecting){ o.disconnect(); near = true; render(); } }, {rootMargin:'300px 0px'});
+    o.observe(book);
+  } else { near = true; render(); }
+})();
+// PC(768px〜)の3つのツアー切り替えボタン（案4）。スマホは横スワイプなので全カード表示のまま
+(function(){
+  var sw = document.querySelector('.cx-sw');
+  if(!sw) return;
+  sw.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-i]');
+    if(!b) return;
+    Array.prototype.forEach.call(sw.querySelectorAll('button'), function(x){ x.setAttribute('aria-selected', x === b); });
+    Array.prototype.forEach.call(document.querySelectorAll('.cx-card'), function(c){ c.classList.toggle('on', c.dataset.i === b.dataset.i); });
+  });
+})();
+if (location.hostname === 'localhost') {
+  var s = document.createElement('script'); s.src = '/devbar.js'; document.body.appendChild(s);
+}
+// モバイルの下部バー: ヒーローを過ぎたら出す
+(function () {
+  var bar = document.getElementById('stickyBar'), head = document.querySelector('.page-head');
+  if (!bar || !head || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (en) {
+    var e = en[0];
+    bar.classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top < 0);
+  }).observe(head);
+})();
+</script>
+</body>
+</html>

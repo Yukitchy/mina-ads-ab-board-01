@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="https://www.animesenseijp.com/favicon.ico" sizes="32x32">
+<link rel="icon" href="https://www.animesenseijp.com/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://www.animesenseijp.com/assets/apple-touch-icon.png">
+<title>下書き：トップ</title><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="description" content="Private Tokyo and Akihabara anime tours with Yuuki, a local guide: a first-day manners class, a private 4 or 6 hour tour, or a custom trip. Online Japanese lessons are at animesenseijp.com/lessons.">
+
+
+
+
+
+
+<style>/* トップ上部のレッスン案内帯（2026-12-15 トップのツアー化） */.lesson-strip{background:var(--ink);color:#fff;text-align:center;font-weight:800;font-size:13.5px;line-height:1.4;padding:9px 14px}.lesson-strip a{color:#fff;text-decoration:none}.lesson-strip b{border-bottom:2px solid var(--ac)}.lesson-strip span{white-space:nowrap}</style>
+
+<meta name="theme-color" content="#E0342A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://www.animesenseijp.com/assets/css/tours.css">
+
+<style>
+/* ツアー一覧: カードから1クリック予約（2026-10-02） */
+/* ══ ヒーロー（2026-12-15 改）：全面動画（ユウキ指示「OGP用の写真12は入れない、動画だけで」）。
+   ツアー動画（720×1280・30fps・音なし・約3.4MB（元素材 akiba-design tour-reel 8.7MB から2パス900kbps、2026-12-15 21時 画質改善））を一画面ぜんぶに敷く。ポスターは動画の1コマ目（OGP写真は使わない）。
+   動画はページ表示後に読み込み・自動再生・ミュート・ループ。低電力モード等で止められたら同じmp4を<img>で出す ══ */
+.fh{position:relative;height:calc(100vh - 120px);height:calc(100svh - 120px);min-height:540px;max-height:900px;overflow:hidden;background:#171012 url(https://www.animesenseijp.com/assets/img/home-hero-poster-hq-20261215.jpg) 50% 40%/cover no-repeat;color:#fff;isolation:isolate}
+.fh .bgv{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.fh::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0006 0%,#0000 20%,#0000 30%,#0009 48%,#000c 66%,#000e 100%)}
+.fh .chip{position:absolute;left:16px;top:16px;display:inline-flex;align-items:center;gap:5px;background:#fffffff2;color:var(--ink);border:2.5px solid var(--ink);border-radius:999px;padding:5px 13px;font-weight:800;font-size:13px;line-height:1.3;box-shadow:3px 3px 0 var(--ink);text-decoration:none;white-space:nowrap}
+.fh .chip b{color:var(--ac)}
+.fh .tx{position:absolute;left:20px;right:20px;bottom:calc(96px + env(safe-area-inset-bottom))}
+@media (max-width:700px){.fh .tx{padding-bottom:110px}}
+.fh .ey{display:flex;align-items:center;gap:8px;margin:0;font-weight:800;font-size:12.5px;letter-spacing:.14em;opacity:.92;line-height:1.3;text-shadow:0 1px 8px #000a}
+.fh .ey::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ac)}
+.fh h1{font-size:clamp(44px,12.8vw,84px);line-height:.96;margin:12px 0 0;color:#fff;text-shadow:0 3px 14px #0008;text-wrap:initial}
+.fh h1 .band{display:inline-block;margin-top:12px;background:var(--ac);color:#fff;border:3px solid var(--ink);border-radius:10px;padding:4px 12px;transform:rotate(-2.5deg);transform-origin:left center;box-shadow:4px 4px 0 var(--ink);font-size:.88em;line-height:1;text-shadow:none;white-space:nowrap}
+.fh .lead{margin:16px 0 0;font-size:14.5px;line-height:1.5;opacity:.95;max-width:36ch;color:#fff}
+.fh .more{display:none}
+@media(max-width:359px){.fh h1{font-size:40px}.fh .chip{font-size:12px;padding:4px 10px}}
+/* 背の低いスマホ（iPhone SE 初代など）：一画面に収め、下の予約ボタンと文字が重ならないよう詰める */
+@media(max-width:859px) and (max-height:700px){.fh{min-height:430px}.fh h1{font-size:38px}.fh h1 .band{margin-top:8px}.fh .lead{display:none}.fh .tx{bottom:calc(84px + env(safe-area-inset-bottom))}}
+@media(max-width:359px) and (max-height:700px){.fh .tx{bottom:calc(130px + env(safe-area-inset-bottom))}}
+@media(min-width:860px){
+  .fh{height:calc(100vh - 100px);min-height:600px;max-height:780px}
+  /* 2026-12-15 ユウキ選択：PCトップ案4「下の字幕帯」— 下を暗くし、文字を下一列（左に見出し・右にボタン）に */
+  .fh::after{background:linear-gradient(0deg,#000e 0%,#000d 24%,#0000 44%)}
+  .fh .chip{left:max(20px,calc((100vw - 1060px)/2 + 20px));top:24px;font-size:14px}
+  .fh .tx{left:max(20px,calc((100vw - 1060px)/2 + 20px));right:max(20px,calc((100vw - 1060px)/2 + 20px));bottom:44px;width:auto;display:grid;grid-template-columns:1fr auto;column-gap:40px;align-items:end}
+  .fh .ey,.fh h1,.fh .lead{grid-column:1}
+  .fh h1 br{display:none}
+  .fh h1{font-size:50px;line-height:1.05}
+  .fh h1 .band{margin-top:6px;font-size:.9em}
+  .fh .lead{margin-top:14px;max-width:none}
+  .fh .more{display:flex;flex-wrap:nowrap;gap:12px;margin:0;grid-column:2;grid-row:1 / span 3;align-self:end}
+  .fh .more .btn.ghost{background:#fff;color:var(--ink)}
+}
+.tc3{display:grid;gap:34px}
+@media(min-width:760px){.tc3{grid-template-columns:repeat(2,1fr);gap:28px}}
+.tc{display:flex;flex-direction:column;background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:7px 7px 0 var(--ink);overflow:hidden;position:relative}
+.tc.hot{box-shadow:7px 7px 0 var(--ac);border-color:var(--ink)}
+.tc .ph{position:relative;aspect-ratio:4/3;overflow:hidden;border-bottom:3px solid var(--ink);background:var(--bg-2)}
+.tc .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s var(--ease)}
+.tc:hover .ph img{transform:scale(1.05)}
+.tc .flag{position:absolute;top:12px;left:12px;background:var(--ac);color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;border:2px solid var(--ink);border-radius:999px;padding:4px 12px;box-shadow:2px 2px 0 var(--ink)}
+.tc .bd{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.tc h3{font-size:25px;margin:0 0 6px}
+.tc .sell{margin:0 0 12px;font-size:15px;line-height:1.6}
+.tc .meta{margin:0 0 14px;padding:0;list-style:none;font-size:13.5px;color:var(--sub);font-weight:700;display:flex;flex-wrap:wrap;gap:4px 14px}
+.tc .quote{margin:0 0 18px;padding:10px 14px;background:var(--ac-tint);border-left:4px solid var(--ac);font-size:13.5px;line-height:1.65;border-radius:0 8px 8px 0}
+.tc .quote cite{display:block;font-style:normal;font-weight:800;font-size:12px;color:var(--ac-deep);margin-top:4px}
+.tc .acts{margin-top:auto;display:flex;flex-direction:column;gap:10px}
+.tc .acts .btn{justify-content:center;text-align:center;width:100%}
+.tc .alt{display:flex;gap:8px}
+.tc .alt .btn{font-size:13px;padding:9px 10px}
+.tc .price{font-family:var(--disp);font-size:22px;color:var(--ac-deep);margin:0 0 14px;line-height:1.1}
+.tc .price small{font-family:var(--maru);font-size:12.5px;font-weight:800;color:var(--sub)}
+.tc .tiers{list-style:none;margin:0 0 16px;padding:0;font-size:16px;line-height:1.3;font-weight:700;border-top:2px dashed var(--line)}
+.tc .tiers li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-bottom:2px dashed var(--line);white-space:nowrap}
+.tc .tiers b{font-family:var(--disp);font-weight:400;font-size:21px;color:var(--ac-deep)}
+.tc .why{margin:0;font-size:13.5px;line-height:1.55;text-align:center}
+.tc .why.or{margin-top:6px}
+.tc,.which{scroll-margin-top:80px}
+/* どれを選ぶか（トップ・ツアー一覧の共通） */
+.which{list-style:none;margin:26px 0 0;padding:0;border-top:2px solid var(--ink)}
+.which a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:2px 20px;min-height:48px;padding:10px 4px;border-bottom:2px solid var(--line);color:var(--txt);text-decoration:none;font-size:15px;line-height:1.45}
+.which b{color:var(--ac-deep);text-decoration:underline;text-underline-offset:3px}
+.tc .more{font-size:13px;font-weight:800;color:var(--ac-deep);text-align:center}
+.vox{display:grid;gap:22px}
+@media(min-width:860px){.vox{grid-template-columns:repeat(3,1fr)}}
+.vox .review{padding:20px;margin:0}
+.vox .review p{margin:8px 0 10px;font-size:15px;line-height:1.7}
+.vox figcaption{font-size:12.5px;font-weight:800;color:var(--sub)}
+.vox .stars{color:var(--ac);letter-spacing:.1em}
+.steps{display:grid;gap:14px;margin-top:26px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps div{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 18px}
+.steps b{font-family:var(--disp);color:var(--ac);font-size:22px;font-weight:400;margin-right:6px}
+.stick{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:3px solid var(--ink);padding:10px 16px;display:none}
+.stick .btn{width:100%;justify-content:center}
+@media(max-width:859px){.stick{display:block}body{padding-bottom:74px}}
+/* 下固定：写真の上では白帯なしで浮かせ、写真を抜けたら白帯（ツアーページ案1と同じ） */
+.stick{transition:background-color .25s ease,border-color .25s ease}
+.stick.float{background:transparent;border-top-color:transparent;padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+</style>
+
+
+</head>
+<body>
+<div id="dbar" lang="ja"><b>確認用の下書き</b><nav><a href="./" aria-current=page>トップ</a><a href="./akihabara-tour/#finale">秋葉原ツアー</a><a href="./private/#book">貸切ツアー</a><a href="./custom/#book">カスタム</a></nav><small>カレンダーは本物です。試すのは日付までにしてください。時間を押すと、その枠が本番でも数分ふさがります。</small></div>
+<style>#dbar{background:#FFE24A;color:#171012;font:700 14px/1.6 "Hiragino Sans","Noto Sans JP",sans-serif;padding:9px 16px}#dbar nav{display:flex;flex-wrap:wrap;gap:2px 14px;margin:0}#dbar a{color:#171012;padding:4px 0}#dbar a[aria-current]{text-decoration:none;font-weight:900}#dbar small{display:block;font-weight:400;font-size:13px}
+#dtoast{position:fixed;left:16px;right:16px;bottom:80px;z-index:2000;background:#171012;color:#fff;font:700 14px/1.6 sans-serif;padding:12px 16px;border-radius:10px;text-align:center}</style>
+<script>(function(){var x=document.getElementById('dads');if(x&&/view=ads/.test(location.search)){x.textContent='ふつうに来た人の表示';x.href='?view=full'}
+function toast(m){var d=document.getElementById('dtoast');if(d)d.remove();d=document.createElement('div');d.id='dtoast';d.lang='ja';d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},2500)}
+document.addEventListener('click',function(e){var l=e.target.closest('a[href]');if(!l||l.host===location.host&&l.protocol!=='mailto:')return;e.preventDefault();toast('下書きなので、別のページへは移動しません')},true);
+document.addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();toast('下書きなので、送信はされません')},true);})();</script>
+
+<div class="lesson-strip"><a href="https://www.animesenseijp.com/lessons/" data-cta="home_strip">Looking for <b>online Japanese lessons</b>? <span>They&rsquo;re here &rarr;</span></a></div>
+
+
+<header class="site-head">
+  <div class="wrap in">
+    <a class="logo" href="./">ANIME <span>SENSEI</span></a>
+    <nav>
+      <a href="./">Tours</a>
+      <a href="https://www.animesenseijp.com/lessons/">Lessons</a>
+      <a href="./akihabara-tour/#learn">Learn</a>
+      <a href="https://www.animesenseijp.com/sensei/">Who's Yuuki?</a>
+      <a href="https://www.animesenseijp.com/tips/">Guides</a>
+      <a href="./akihabara-tour/#faq">FAQ</a>
+      <a class="btn-sm" href="./custom/">Custom trip</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="fh" id="top">
+    <video class="bgv" id="reel" muted loop playsinline autoplay preload="none" poster="https://www.animesenseijp.com/assets/img/home-hero-poster-hq-20261215.jpg" data-src="https://www.animesenseijp.com/assets/video/home-hero-hq-20261215.mp4" aria-label="30 seconds of a real Akihabara anime tour with Yuuki"></video>
+    <a class="chip" href="#reviews">&#9733; <b>4.97</b> &middot; 178 reviews</a>
+    <div class="tx">
+      <p class="ey">AKIHABARA &amp; TOKYO &middot; IN ENGLISH</p>
+      <h1>YOUR DAY<br> IN TOKYO,<br> <span class="band">WITH A LOCAL.</span></h1>
+      <p class="lead">Private tours built around the series you love. Book in a few clicks.</p>
+      <div class="more">
+        <a class="btn red" href="./private/#book">Private Tokyo tour from &yen;45,000 &rarr;</a>
+        <a class="btn ghost" href="#pick">Compare all 4 tours</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="pick">
+    <div class="wrap">
+      <p class="eyebrow">PICK YOUR DAY</p>
+      <h2>FOUR TOURS. ONE GUIDE.</h2>
+      <ul class="which">
+        <li><a href="#t-akiba"><span>I want anime shops, arcades and Akihabara</span><b>Akihabara Anime Tour</b></a></li>
+        <li><a href="#t-private"><span>I want more of Tokyo, or a mix of anime and food</span><b>Private Tokyo Tour</b></a></li>
+        <li><a href="#t-first"><span>I just landed and want to learn trains, shops and manners</span><b>Tokyo First Day Tour</b></a></li>
+        <li><a href="#t-custom"><span>I want several days planned for me</span><b>Custom Itinerary</b></a></li>
+      </ul>
+      <div class="tc3" style="margin-top:34px">
+
+        <article class="tc" id="t-akiba">
+          <div class="ph"><span class="flag">&#9733;4.97 &middot; MOST BOOKED</span><img loading="lazy" src="https://www.animesenseijp.com/assets/img/akiba-street.webp" alt="Two guests smiling with fresh taiyaki on an Akihabara street"></div>
+          <div class="bd">
+            <h3>AKIHABARA ANIME TOUR</h3>
+            <p class="sell">Half a day in anime town, routed through the floors and shops that belong to <b>your</b> fandom.</p>
+            <ul class="meta"><li>3&ndash;4 hours</li><li>Start time: pick it in the calendar</li><li>100% private</li></ul>
+            <ul class="tiers">
+              <li><span>1&ndash;2 guests</span><span><b>&yen;18,000</b> each</span></li>
+              <li><span>3&ndash;4 guests</span><span><b>&yen;45,000</b> total</span></li>
+              <li><span>5&ndash;6 guests</span><span><b>&yen;54,000</b> total</span></li>
+            </ul>
+            <blockquote class="quote">&ldquo;I would have missed 75% of all locations we actually have been to.&rdquo;<cite>F. &middot; solo traveler &middot; Airbnb</cite></blockquote>
+            <div class="acts">
+              <a class="btn red" href="./akihabara-tour/#finale">See dates &amp; book direct &rarr;</a>
+              <p class="why">Plan with me before the day. Moving your date is free if I'm available.</p>
+              <p class="why or"><b>Prefer a booking site?</b> Same tour, with that site's own price and cancellation terms.</p>
+              <div class="alt">
+                <a class="btn" href="https://www.airbnb.com/experiences/386416" target="_blank" rel="noopener">Airbnb</a>
+                <a class="btn" href="https://www.viator.com/tours/Tokyo/Akiba-Tailor-made-Tour-for-Anime-Fans/d334-176858P1" target="_blank" rel="noopener">Viator</a>
+              </div>
+              <a class="more" href="./custom/#ask">Ask a question</a>
+              <a class="more" href="./akihabara-tour/">See the route and meeting point &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tc" id="t-first">
+          <div class="ph"><span class="flag">DAY 1 &middot; NEW</span><img loading="lazy" src="https://www.animesenseijp.com/assets/img/first-day-briefing.webp" alt="Yuuki explaining a Japanese map to guests over coffee before the first-day tour"></div>
+          <div class="bd">
+            <h3>TOKYO FIRST DAY TOUR</h3>
+            <p class="sell">Land, learn the rules, then do it for real: trains, konbini, the shrine, a meal. The city is the classroom.</p>
+            <ul class="meta"><li>3 hours</li><li>Morning start, from Asakusa</li><li>6&ndash;8 people max</li></ul>
+            <p class="price"><small>From</small> &yen;12,000 <small>per person</small></p>
+            <div class="acts">
+              <a class="btn red" href="./custom/?tour=first-day#ask">Request a date &rarr;</a>
+              <a class="more" href="./custom/?tour=first-day#ask">Ask a question</a>
+              <a class="more" href="https://www.animesenseijp.com/tours/first-day/">See what we do &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tc hot" id="t-private">
+          <div class="ph"><span class="flag">NEW &middot; BOOK FIRST, PLAN AFTER</span><img loading="lazy" src="https://www.animesenseijp.com/assets/img/step1-hello.webp" alt="Yuuki taking a selfie with a family of guests on a sunny Akihabara street""></div>
+          <div class="bd">
+            <h3>PRIVATE TOKYO TOUR</h3>
+            <p class="sell">Anime, food, first-day manners, or a mix. Book the date, then we plan the day together. Three plan options reach you within 24 hours.</p>
+            <ul class="meta"><li>4 or 6 hours</li><li>Start 10:00 or 13:00</li><li>1&ndash;6 people, one price</li></ul>
+            <p class="price"><small>From</small> &yen;45,000 <small>per group</small></p>
+            <div class="acts">
+              <a class="btn red" href="./private/#book">Book a date &rarr;</a>
+              <a class="more" href="./custom/?tour=private#ask">Ask a question</a>
+              <a class="more" href="./private/">See how it works &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tc" id="t-custom">
+          <div class="ph"><span class="flag">WHOLE TRIP</span><img loading="lazy" src="https://www.animesenseijp.com/assets/img/tour-flyers.webp" alt="Printed Akiba tailor-made tour itinerary sheets spread on a table"></div>
+          <div class="bd">
+            <h3>CUSTOM ITINERARY</h3>
+            <p class="sell">Your dates, your series, your pace. A plan for the whole trip, and me as your guide on the days you want one.</p>
+            <ul class="meta"><li>One day to a whole trip</li><li>Start times set in your plan</li></ul>
+            <p class="price">Quote after a short form</p>
+            <div class="acts">
+              <a class="btn red" href="./custom/#ask">Plan a multi-day trip &rarr;</a>
+              <a class="more" href="mailto:hello@animesenseijp.com?subject=Tour%20question">Ask a question</a>
+              <a class="more" href="./custom/">How it works &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="sec tint" id="reviews">
+    <div class="wrap">
+      <p class="eyebrow">FROM GUESTS WHO WALKED IT</p>
+      <h2>NOT JUST FOR ANIME EXPERTS.</h2>
+      <div class="vox" style="margin-top:30px">
+        <figure class="review pop"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;I never imagined I'd enjoy this experience so much, given that I'm not particularly into anime or Akihabara culture.&rdquo;</p>
+          <figcaption>Not an anime fan &middot; AIRBNB</figcaption></figure>
+        <figure class="review pop"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;He doesn&rsquo;t treat you like a tour guide but more like a friend showing you around the city. My kids loved going around the anime shops and the arcades.&rdquo;</p>
+          <figcaption>Family with kids &middot; AIRBNB</figcaption></figure>
+        <figure class="review pop"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Akihabara is a complex maze filled with hundreds of shops that would take a normal person days to find what they need. Yuki makes the entire experience seamless.&rdquo;</p>
+          <figcaption>Solo traveler &middot; TRIPADVISOR</figcaption></figure>
+      </div>
+      <div class="steps">
+        <div><b>1</b>Day one: learn the rules</div>
+        <div><b>2</b>Day two: the day you came for</div>
+        <div><b>3</b>Whole trip: planned around you</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap center">
+      <p class="eyebrow">BEYOND AKIHABARA</p>
+      <h2>TOURS BY GUIDES I TRUST.</h2>
+      <p class="lead prose mid">Izakaya in Shinjuku, ramen in Yokohama, a boat in Tokyo Bay, sushi in Kanazawa. Nine tours run by local guides I know in person.</p>
+      <div class="cta-row mid"><a class="btn" href="https://www.animesenseijp.com/tours/local-guides/">See the 9 tours &rarr;</a></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap center">
+      <p class="eyebrow">NOT SURE WHICH ONE</p>
+      <h2>JUST ASK ME.</h2>
+      <p class="lead prose mid">Write one paragraph about your trip and I'll tell you honestly which of
+        these fits &mdash; or that none of them do.</p>
+      <div class="cta-row mid">
+        <a class="btn red" href="./custom/#ask">Send me your trip &rarr;</a>
+        <a class="btn" href="mailto:hello@animesenseijp.com?subject=Tour%20question">Email hello@animesenseijp.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<div class="stick" id="stick"><a class="btn red" href="./private/#book">Book a private tour from &yen;45,000 &rarr;</a></div>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p class="h">ANIME SENSEI</p>
+        <p>Personalized anime tours &amp; online Japanese lessons with a real Tokyo otaku.</p>
+        <p>Serving Akihabara &amp; Tokyo, Japan · Online lessons worldwide</p>
+        <a href="mailto:hello@animesenseijp.com">hello@animesenseijp.com</a>
+      </div>
+      <div>
+        <p class="h">TOURS</p>
+        <a href="./">All tours</a>
+        <a href="https://www.animesenseijp.com/tours/first-day/">Tokyo First Day Tour</a>
+        <a href="./akihabara-tour/">Akihabara anime tour</a>
+        <a href="./private/">Private Tokyo tour</a>
+        <a href="./custom/">Custom itinerary</a>
+        <a href="https://www.animesenseijp.com/tours/local-guides/">Tours by local guides</a>
+      </div>
+      <div>
+        <p class="h">EXPLORE</p>
+        <a href="https://www.animesenseijp.com/sensei/">Who's Yuuki?</a>
+        <a href="https://www.animesenseijp.com/tips/">Guides to Tokyo</a>
+        <a href="https://www.animesenseijp.com/kit/">Yuuki's Japan Kit</a>
+        <a href="./akihabara-tour/#faq">FAQ</a>
+      </div>
+      <div>
+        <p class="h">THE SMALL PRINT</p>
+        <a href="https://www.animesenseijp.com/terms/">Booking terms</a>
+        <a href="https://www.animesenseijp.com/privacy/">Privacy policy</a>
+      </div>
+      <div>
+        <p class="h">OFFICIAL LINKS</p>
+        <a href="https://www.animesenseijp.com/akihabara-tour/">Akihabara tours — animesenseijp.com/akihabara-tour</a>
+        <a href="https://www.animesenseijp.com/lessons/">Online Japanese lessons — animesenseijp.com/lessons</a>
+        <a href="https://www.animesenseijp.com/1on1/">Book a 1-on-1 lesson</a>
+        <a href="https://www.instagram.com/yukianimesensei/">Instagram @yukianimesensei</a>
+      </div>
+    </div>
+    <p class="legal">© <span id="yr">2026</span> Anime Sensei · Adventure in Akihabara with Anime · Made with ♥ in Tokyo<br>Anime Sensei (Yuuki) is not affiliated with any app or company called Anime Sensei / anime-sensei.com. The links above are the only official ones.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+// ヒーロー動画（全面）：ポスター（動画の1コマ目）を先に出し、ページ表示後に動画を読み込んで再生（自動再生・ミュート・ループ）。
+// iPhoneの低電力モード等で<video>の自動再生が止められたら、同じmp4を<img>で出す（/akihabara-tour/ と同じ手）
+(function(){
+  var v=document.getElementById('reel');if(!v)return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  function go(){
+    v.src=v.getAttribute('data-src');v.muted=true;
+    var p=v.play();
+    if(p&&p.catch)p.catch(function(){
+      var img=new Image();img.className='bgv';img.alt=v.getAttribute('aria-label');
+      img.onload=function(){v.replaceWith(img)};img.src=v.src;
+    });
+  }
+  if(document.readyState==='complete')go();else addEventListener('load',go);
+})();
+// 写真の上では下の予約ボタンを浮かせ、写真を抜けたら白帯
+(function(){
+  var s=document.getElementById('stick'),h=document.getElementById('top');if(!s||!h)return;
+  function upd(){s.classList.toggle('float',h.getBoundingClientRect().bottom>innerHeight-90)}
+  upd();addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);
+})();
+if (location.hostname === 'localhost') {
+  var s = document.createElement('script'); s.src = '/devbar.js'; document.body.appendChild(s);
+}
+</script>
+<script>(function(){var h=location.hash.slice(1);if(h&&['book','notes','stories','teacher','faq','tour'].indexOf(h)>=0&&!document.getElementById(h)){location.replace('/lessons/#'+h);return}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||!window.gtag||!/^\/lessons\/?$/.test(a.pathname)||a.host!==location.host)return;gtag('event','lesson_cta_click',{cta_dest:'/lessons/',cta_area:a.getAttribute('data-cta')||(a.closest('.site-head')?'header':a.closest('.site-foot')?'footer':'body'),cta_text:(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,80),page_path:location.pathname,transport_type:'beacon'})},true)})();</script>
+</body>
+</html>
