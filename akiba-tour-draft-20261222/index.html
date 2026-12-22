@@ -52,7 +52,13 @@
 .ap-cell b{font-family:var(--disp);font-size:26px;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
 .ap-cell b s{color:var(--sub);font-weight:400;font-size:18px}
 .ap-cell span{font-size:13px;color:var(--sub);line-height:1.4}
-.ap-vs b{color:var(--ac-deep)}
+/* Viator との値段の比較（2名のときの1人あたり。値段を変えたら日付も直す） */
+.ap-vs small{font-size:13px;letter-spacing:0;text-transform:none;line-height:1.4}
+.ap-row{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0 14px;margin:0;padding:8px 0;border-bottom:1px solid var(--line,#E5DAD9)}
+.ap-cell .ap-row span{font-size:15px;color:var(--ink);font-weight:700}
+.ap-row b{font-size:20px}
+.ap-me b{color:var(--ac-deep);font-size:26px}
+.ap-me{border-bottom:0}
 .ap-cta{justify-content:center;align-items:flex-start}
 .ap-cta .btn{margin:0 0 6px}
 /* 広告流入時はOTAへの導線を消す（広告費で呼んだ客を手数料のかかる窓口へ流さない）。ロゴ・評価の文字は残る */
@@ -716,7 +722,12 @@ document.addEventListener('DOMContentLoaded',function(){document.getElementById(
       <div class="ap-grid">
         <div class="ap-cell"><small>1–2 guests</small><b>¥18,000</b><span>per person</span></div>
         <div class="ap-cell"><small>3–4 guests</small><b>¥45,000</b><span>total for the whole group · 5–6 guests: ¥54,000 total</span></div>
-        <div class="ap-cell ap-vs"><small>Same guide on Viator</small><b><s>¥23,810</s> → ¥18,000</b><span>Book direct with the guide himself</span></div>
+        <div class="ap-cell ap-vs">
+          <small>Same tour, same guide: price per person for 2 guests</small>
+          <p class="ap-row"><span>If you book through Viator</span><b>¥23,810</b></p>
+          <p class="ap-row ap-me"><span>If you book direct, here</span><b>¥18,000</b></p>
+          <span class="ap-asof">Viator price as shown on Dec 22, 2026</span>
+        </div>
         <div class="ap-cell ap-cta no-ads"><a class="btn" href="#finale">Check dates &amp; book</a><span>Free cancellation up to 7 days before</span></div>
       </div>
     </div>
