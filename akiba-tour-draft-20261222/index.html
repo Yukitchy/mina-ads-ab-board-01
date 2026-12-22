@@ -1355,10 +1355,14 @@ window.asTrack = (function(){
     window.Cal('on',{action:'bookingSuccessful',callback:function(){ if(window.gtag) gtag('event','book_direct',{platform:'direct'}); }});
     // 予約の一歩手前（カレンダーで日付か時間を選んだ）を booking_start で1回だけ送る。
     // Calに専用イベントが無いので画面遷移の合図を使い、月送り（直後か直前に空き枠を読み直す）は除く
-    var bsT, bsSlots = 0;
+    // 時間を選んだ時は直後(約0.7秒)に空き枠を読み直すので、上の待ち方だけだと数え漏れる（12/22実測）。
+    // 日付・時間の選択は画面遷移の直前に availabilityLoaded が届き、月送りでは届かないので、それでも見分ける
+    var bsT, bsSlots = 0, bsAvail = 0;
     window.addEventListener('message', function(e){
       var d = e.data;
       if(bsDone || !d || d.originator !== 'CAL' || !/(^|\.)cal\.com$/.test(e.origin.replace(/^https:\/\//,''))) return;
+      if(d.type === 'availabilityLoaded') bsAvail = Date.now();
+      else if(d.type === '__routeChanged' && Date.now() - bsAvail < 200 && Date.now() - bsSlots > 1500) bookingStart();
       if(d.type === 'slotsFetched'){ bsSlots = Date.now(); clearTimeout(bsT); bsT = 0; }
       else if(d.type === '__routeChanged' && !bsT && Date.now() - bsSlots > 1500){
         bsT = setTimeout(bookingStart, 3000);
