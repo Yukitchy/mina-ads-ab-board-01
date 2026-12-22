@@ -1330,6 +1330,12 @@ window.asTrack = (function(){
   function setup(msg){
     mount.innerHTML = '<div class="bk-setup">' + msg + '</div>';
   }
+  // booking_start は1回だけ。カレンダー内の選択（bootCal）と、上の空き日ボタンの両方から呼ぶ
+  var bsDone = false;
+  function bookingStart(){
+    if(bsDone) return; bsDone = true;
+    if(window.gtag) gtag('event','booking_start',{platform:'direct'});
+  }
   // Cal.comの公式ブートストラップ。先にキュー関数Calを生やしてからembed.jsを読む
   function bootCal(){
     if(window.Cal) return;
@@ -1349,13 +1355,13 @@ window.asTrack = (function(){
     window.Cal('on',{action:'bookingSuccessful',callback:function(){ if(window.gtag) gtag('event','book_direct',{platform:'direct'}); }});
     // 予約の一歩手前（カレンダーで日付か時間を選んだ）を booking_start で1回だけ送る。
     // Calに専用イベントが無いので画面遷移の合図を使い、月送り（直後か直前に空き枠を読み直す）は除く
-    var bsT, bsSlots = 0, bsDone = false;
+    var bsT, bsSlots = 0;
     window.addEventListener('message', function(e){
       var d = e.data;
       if(bsDone || !d || d.originator !== 'CAL' || !/(^|\.)cal\.com$/.test(e.origin.replace(/^https:\/\//,''))) return;
       if(d.type === 'slotsFetched'){ bsSlots = Date.now(); clearTimeout(bsT); bsT = 0; }
       else if(d.type === '__routeChanged' && !bsT && Date.now() - bsSlots > 1500){
-        bsT = setTimeout(function(){ bsDone = true; if(window.gtag) gtag('event','booking_start',{platform:'direct'}); }, 3000);
+        bsT = setTimeout(bookingStart, 3000);
       }
     });
     // 既定がダークでサイトから浮くので、ライト固定＋ブランドの赤に揃える
@@ -1434,7 +1440,7 @@ window.asTrack = (function(){
   daysBox.addEventListener('click', function(e){
     var b = e.target.closest('button[data-day]');
     if(!b) return;
-    day = b.dataset.day; near = true; render(); asTrack('open_day_tap');
+    day = b.dataset.day; near = true; render(); asTrack('open_day_tap'); bookingStart();
     daysBox.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
   });
   openDays();
