@@ -1,9 +1,0 @@
-<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>幅の確認</title>
-<style>body{margin:0;display:flex;gap:12px;align-items:flex-start;background:#ccc;font:12px sans-serif}iframe{border:0;background:#fff;height:840px}</style>
-<body><div aria-hidden="true" id="b" style="display:flex;gap:12px"></div><script>
-var q=new URLSearchParams(location.search),u=q.get('u')||'./',ys=(q.get('y')||'0').split(',');
-if(!/^(\.\/|akihabara-tour\/|private\/|custom\/|https:\/\/www\.animesenseijp\.com\/)/.test(u))u='./';
-ys.forEach(function(y,i){var f=document.createElement('iframe');f.style.width=(q.get('w')||'390')+'px';f.src=u;b.appendChild(f);
-f.onload=function(){if(/^https/.test(u))return;setTimeout(function(){var d=f.contentDocument,s=isNaN(y)?d.querySelector(y):0,top=s?s.getBoundingClientRect().top+f.contentWindow.scrollY-70:+y;f.contentWindow.scrollTo({top:top,behavior:'instant'});
-if(i==ys.length-1){var p=document.createElement('p');p.textContent='scrollWidth '+d.documentElement.scrollWidth+' / client '+d.documentElement.clientWidth+' / height '+d.documentElement.scrollHeight;document.body.appendChild(p)}},4000)}});
-</script>

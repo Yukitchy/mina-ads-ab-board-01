@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><style>body{margin:0;display:flex;gap:12px;background:#ccc;font:12px sans-serif}iframe{border:0;background:#fff;height:844px}</style><body><script>
+// 幅の確認用（あとで消す）。g=ページ@スクロール先@幅 を | で区切る
+new URLSearchParams(location.search).get('g').split('|').forEach(function(x){var a=x.split('@');if(!/^(\.\/|akihabara-tour\/|private\/|custom\/)/.test(a[0]))return;var f=document.createElement('iframe');f.style.width=a[2]+'px';f.src=a[0];document.body.appendChild(f);
+f.onload=function(){var d=f.contentDocument,w=f.contentWindow;d.getElementById('dbar').style.display='none';setTimeout(function(){var s=a[1]&&d.querySelector(a[1]);if(s)w.scrollTo({top:s.getBoundingClientRect().top+w.scrollY-70,behavior:'instant'});var p=document.createElement('p');p.textContent=d.documentElement.scrollWidth+'/'+d.documentElement.clientWidth;document.body.appendChild(p)},3500)}});
+</script>
