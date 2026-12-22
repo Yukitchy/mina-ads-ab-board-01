@@ -1424,7 +1424,7 @@ window.asTrack = (function(){
         if(first.length === 1) label += ', ' + new Date(first[0].time).toLocaleTimeString('en-US', {hour:'numeric', minute:'2-digit', timeZone:'Asia/Tokyo'}).replace(':00', '') + ' (Tokyo time)';
         nextBox.querySelector('b').textContent = label;
         var row = daysBox.querySelector('div'); row.textContent = '';
-        days.slice(0, 5).forEach(function(d){
+        days.slice(0, 4).forEach(function(d){
           var b = document.createElement('button');
           b.type = 'button'; b.dataset.day = d; b.textContent = dayLabel(d); b.setAttribute('aria-pressed', 'false');
           row.appendChild(b);
