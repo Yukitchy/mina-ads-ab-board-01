@@ -586,17 +586,22 @@ html.ads-mode .site-foot .cols>div:not(.ad-keep){display:none;}
 html.ads-mode .finale{padding:34px 0 44px;border-top:0;scroll-margin-top:60px;}
 html.ads-mode .finale .booker{margin-top:18px;}
 html.ads-mode .adprice{border-top:0;}
-html.ads-mode .sec{padding:44px 0;}
+html.ads-mode .sec{padding:38px 0;}
 @media(max-width:639px){
-  html.ads-mode .ap-grid{grid-template-columns:1fr 1fr;}
-  html.ads-mode .ap-vs{grid-column:1/-1;}
-  html.ads-mode .chips{display:none;}
-  html.ads-mode .sec .lead{margin-bottom:22px;}
+  /* 人数別の料金はヒーローと予約カードに出ているので、ここはViatorとの差だけ */
+  html.ads-mode .ap-cell:not(.ap-vs){display:none;}
+  html.ads-mode .hero h1{font-size:clamp(40px,13.2vw,110px);}
+  html.ads-mode .next-open b{font-size:19px;}
+  html.ads-mode .chips,html.ads-mode .sec .lead,html.ads-mode .sec .eyebrow{display:none;}
+  html.ads-mode #tour .steps{margin-top:22px;}
+  html.ads-mode .rev-strip{margin-top:20px;}
+  html.ads-mode .faq{gap:10px;margin-top:22px!important;}
   html.ads-mode .steps{gap:14px;}
   html.ads-mode .step{display:grid;grid-template-columns:104px minmax(0,1fr);transform:none;}
   html.ads-mode .step img{height:100%;}
   html.ads-mode .step .body{border-top:0;border-left:3px solid var(--ink);padding:12px 14px 14px;}
   html.ads-mode .step h3{font-size:17px;}
+  html.ads-mode .step p{line-height:1.6;}
   html.ads-mode .step .n{width:34px;height:34px;font-size:17px;line-height:1;display:grid;place-items:center;}
 }
 
@@ -696,7 +701,7 @@ document.addEventListener('DOMContentLoaded',function(){document.getElementById(
       <p class="hook no-ads">The anime you love — in the town it came from.</p>
       <p class="fine no-ads">“Places we never would have found on our own.” — Airbnb guests</p>
       <p class="fine"><span style="white-space:nowrap">4.97★ on Airbnb (178 reviews)</span> · <span style="white-space:nowrap">5.0★ on Viator (189 reviews)</span></p>
-      <p class="fine ads-only">¥18,000 per person for 1–2 guests, ¥45,000 total for a group of 3–4</p>
+      <p class="fine ads-only">1–2 guests ¥18,000 each · <span style="white-space:nowrap">3–4 guests ¥45,000 total</span> · <span style="white-space:nowrap">5–6 guests ¥54,000 total</span></p>
       <a class="next-open" id="nextOpen" href="#finale" hidden><small>Next open day</small><b></b></a>
       <div class="cta-row">
         <a class="btn white" href="#finale">Check dates &amp; book</a>
@@ -1145,8 +1150,8 @@ if(document.documentElement.classList.contains('ads-mode')){
     <div class="cols">
       <div class="ad-keep">
         <p class="h">ANIME SENSEI</p>
-        <p>Personalized anime tours &amp; online Japanese lessons with a real Tokyo otaku.</p>
-        <p>Serving Akihabara &amp; Tokyo, Japan · Online lessons worldwide</p>
+        <p class="no-ads">Personalized anime tours &amp; online Japanese lessons with a real Tokyo otaku.</p>
+        <p class="no-ads">Serving Akihabara &amp; Tokyo, Japan · Online lessons worldwide</p>
         <a href="mailto:hello@animesenseijp.com">hello@animesenseijp.com</a>
       </div>
       <div>
@@ -1416,7 +1421,7 @@ window.asTrack = (function(){
         daysBox.hidden = nextBox.hidden = !days.length;
         if(!days.length) return;
         var first = s[days[0]], label = dayLabel(days[0]);
-        if(first.length === 1) label += ', ' + new Date(first[0].time).toLocaleTimeString('en-US', {hour:'numeric', minute:'2-digit', timeZone:'Asia/Tokyo'}) + ' (Tokyo time)';
+        if(first.length === 1) label += ', ' + new Date(first[0].time).toLocaleTimeString('en-US', {hour:'numeric', minute:'2-digit', timeZone:'Asia/Tokyo'}).replace(':00', '') + ' (Tokyo time)';
         nextBox.querySelector('b').textContent = label;
         var row = daysBox.querySelector('div'); row.textContent = '';
         days.slice(0, 5).forEach(function(d){
