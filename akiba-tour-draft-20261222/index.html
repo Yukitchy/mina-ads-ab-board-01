@@ -553,11 +553,11 @@ a.seal:hover{box-shadow:7px 8px 0 var(--ink);}
 @media(min-width:900px){
   /* 左列の5要素はmin-contentで詰め、余りは最後の空き行が吸う（以前は行がカレンダーの
      高さに引き伸ばされて、見出しと金額の間に大穴が空いていた） */
-  .booker{max-width:840px;display:grid;grid-template-columns:270px minmax(0,1fr);
+  .booker{max-width:840px;display:grid;grid-template-columns:270px minmax(0,1fr);grid-template-rows:repeat(9,auto) 1fr;
     grid-template-rows:repeat(5,min-content) 1fr;
     gap:0 26px;align-items:start;padding:20px 22px 22px;}
   .booker>*{grid-column:1;}
-  .booker .bk-mount{grid-column:2;grid-row:1/span 6;margin-top:0;min-height:520px;}
+  .booker .bk-mount{grid-column:2;grid-row:1/span 10;margin-top:0;min-height:520px;}
   .booker .bk-note{margin-top:16px;}
 }
 
