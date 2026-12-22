@@ -3,7 +3,7 @@
 <pre id="o"></pre><div id="f"></div>
 <script>
 var q=new URLSearchParams(location.search),w=+(q.get('w')||390),h=+(q.get('h')||844),y=+(q.get('y')||0);
-var f=document.createElement('iframe');f.width=w;f.height=h;f.src='./?view='+(q.get('view')||'ads');document.getElementById('f').appendChild(f);
+var f=document.createElement('iframe');f.width=w;f.height=h;f.src='./?view='+(q.get('view')||'ads')+'&a='+(q.get('a')||0);document.getElementById('f').appendChild(f);
 window.ev=[];
 f.onload=function(){var W=f.contentWindow,D=W.document;W.gtag=function(){ev.push([].slice.call(arguments,1).map(function(x){return typeof x==='string'?x:JSON.stringify(x)}).join(' '))};
 function rep(){var de=D.documentElement,o='w='+w+' scrollWidth='+de.scrollWidth+' body='+D.body.scrollWidth+' height='+de.scrollHeight+' screens='+(de.scrollHeight/h).toFixed(1)+'\n';
